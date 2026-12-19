@@ -5,22 +5,22 @@ Raporty z sesji
 
 Jesteśmy lokalną komórką Terriletei, agencji, która ubezpiecza i odbudowuje tereny po wojnie i zajmuje się anomaliami „niższego sortu”. Przyjechałyśmy do Szemrot po anonimowym cynku, że pomnik Sowińskiego chodzi nocą do spalonego baru „Gulasz u Mamy”.
 
-### Gdzie jesteśmy po sesji 3
+### Gdzie jesteśmy po sesji 4
 
-Bar podpalono celowo, żeby zasypać zejście do podziemi. Ida, córka właścicielki, żyje i próbuje rozebrać mur pod pomnikiem i „Gulaszem”. Według niej za murem jest dowód, że jej matka zamurowała ludzi. Za każdym razem, gdy Ida próbuje się przebić, przychodzi Sowiński, a ubytki wypełnia twardy „brąz”.
+Sprawa Szemrot jest zamknięta. Pod miastem ludzie pod dowództwem Sowińskiego, m.in. Wiesława, zamurowali coś, co wydziela energię Ixion i przecieka w dół, do źródeł geotermalnych; stąd rośnie temperatura. Posąg Sowińskiego naprawdę chodzi: pilnuje, żeby to zostało zamknięte, i chciał zabić Idę, która rozbierała mur. Wiesława z poczucia winy wydawała darmowe jedzenie, a kiedy Ida zaczęła kopać, wysadziła dom.
 
-Stoimy przy tym murze pod ziemią, z Idą i przestraszonym dzieciakiem z młodzieży. Irse nie ma sprzętu, a Fafik uciekł w panice przed czymś, czego nikt inny nie usłyszał. Centrala dała nam 3 dni, zostało ok. 2,5.
+Wyszłyśmy z podziemi prosto na ludzi Kseni Radlic, którzy zaspawywali wejście pod termami. Ksenia nas zamknęła, a potem na termy wszedł posąg. Uratowałyśmy dzieci, rannego żołnierza Mareczka i większość cywilów; Irse wjechała autem w posąg, a ten zszedł z powrotem pod ziemię. Ida przeżyje, ale przechodzi przemianę anomalną. Straciłyśmy auto i sprzęt, a za zniszczenie dronów Kseni drużyna musi coś dla niej zrobić.
 
-Najpilniejsze:
+Co zostaje, jeśli wrócimy do tych postaci:
 
-- Co z murem: otwierać teraz czy wrócić przygotowanymi?
-- Wyprowadzić Idę i dzieciaka na powierzchnię.
-- Porozmawiać z Wiesławą o zamurowanych ludziach.
-- Rano: kontener medyczny, wyniki próbek, sprzęt do podziemi.
+- Dług u Kseni Radlic, na polecenie szefowej.
+- Skażony artefakt, który dzieciak z młodzieży wyniósł z podziemi.
+- „Szara mysz”, asystentka Kseni, która dawała nam znaki.
+- Leczenie łącza Irse i nowy sprzęt.
 
 [![Rzut izometryczny targowiska w Szemrotach](obrazy/targowisko.png)](podsumowanie.md#mapa-targowiska)
 
-**[Pełne podsumowanie sesji 1–3: ustalenia, ludzie, stan drużyny, otwarte wątki](podsumowanie.md)**
+**[Pełne podsumowanie sesji 1–4: ustalenia, ludzie, stan drużyny, otwarte wątki](podsumowanie.md)**
 
 **[Uściślenia o świecie: Sojusz Letejski, Przelotyk, Aurum, Bezpieczna Jutrzenka](swiat.md)**
 
