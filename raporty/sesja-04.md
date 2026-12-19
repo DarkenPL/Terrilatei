@@ -115,7 +115,7 @@ Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej 
 
 - Po drodze chowa się obsługa term, przerażona, bez pojęcia, co się dzieje. Gości już nie ma. MG uprzedził: jeśli zaczniemy ratować ludzi, może być problem. Kate jako ratownik nie przeszła obojętnie.
 - Żołnierz, który nas osłaniał, został ciężko ranny. Luna wróciła po niego i go ustabilizowała; nazwała go Mareczek, i tak już zostało. Reszta ludzi Kseni się wycofała, więc nie ma osłony ogniowej.
-- Irse z Leonem wyprowadzili Idę i dzieciaka. Długo myślałyśmy, że dzieci jest więcej; MG wyjaśnił, że to tylko Ida i trzynastolatek z podziemi. Irse zostawiła ich w bezpiecznym miejscu pod opieką rozgarniętego cywila, a Leon poszedł ewakuować ludzi.
+- Irse wyprowadziła Idę i dzieciaka i zostawiła ich w bezpiecznym miejscu pod opieką rozgarniętego cywila. Początkowo Irse i Finka myślały, że dzieci jest więcej, dlatego Leon, postać Finki, też miał iść, ale zedytowaliśmy fikcję i Leon tam nigdy nie poszedł.
 - Leon wpadł na pomysł, żeby podjechać autem bliżej. MG nazwał to jednym z bardziej błyskotliwych pomysłów sesji. Irse rozważała zastrzyk adrenaliny z auta, ale MG ostrzegł: kilkanaście minut działania, a dłużej to prawie pewna śmierć. Ostatecznie usiadła za kierownicą.
 - Coś zawaliło się między Luną z Mareczkiem a resztą. Luna z bliska zobaczyła Sowińskiego: posąg rozdziera sufit głową, chodzi czasem na trzech kończynach, bo nie ma dłoni aż do przedramienia. Kiedy ktoś do niego strzela, tylko celuje kończyną i ten człowiek pada. Przy zmianie kąta widać migające, bardzo cienkie nici jak igły.
 - Posąg przystanął, spojrzał na budynek, z którego wyszła Luna, wodził wzrokiem za czymś przez ścianę, a potem spojrzał na parking.
