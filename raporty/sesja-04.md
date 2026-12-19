@@ -96,7 +96,7 @@ W pokoju są dwa łóżka do masażu, świece i przyciemnione światło. Ktoś z
 
 ### 3. Strażnicy za drzwiami
 
-Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr, 3 Vz, 1 Xz). W trakcie doszły 2 Vr za odgrywanie i 5 żetonów chaosu (Om): MG dał je po argumentach Kate o pacjentce i liczą się jak sukces, ale za ustaloną cenę „coś się będzie działo z Idą”. Wybrałyśmy 5 zamiast 3. MG dodał też 2 żetony Vp; z nagrania nie wynika jasno, czym są. Wynik: strażnik się przejął i poszedł kogoś zawiadomić, a ceną była Ida.
+Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr, 3 Vz, 1 Xz). W trakcie doszły 2 Vr za odgrywanie i 5 żetonów chaosu (Om): MG dał je po argumentach Kate o pacjentce i liczą się jak sukces, ale za ustaloną cenę „coś się będzie działo z Idą”. Wybrałyśmy 5 zamiast 3. MG dodał też 2 żetony Vp; z nagrania nie wynika jasno, czym są. Wynik: strażnik się przejął i poszedł kogoś zawiadomić. Cena z Idą się nie uruchomiła: żetony chaosu były tylko potencjałem, który mógł się zrealizować mocniej, a jedyny wylosowany Om został anulowany.
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |
