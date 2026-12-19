@@ -123,7 +123,7 @@ Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej 
 - Leon wpadł na pomysł, żeby podjechać autem bliżej. MG nazwał to jednym z bardziej błyskotliwych pomysłów sesji. Irse rozważała zastrzyk adrenaliny z auta, ale MG ostrzegł: kilkanaście minut działania, a dłużej to prawie pewna śmierć. Ostatecznie usiadła za kierownicą.
 - Posąg przystanął, spojrzał na budynek, z którego wyszła Luna, wodził wzrokiem za czymś przez ścianę, a potem spojrzał na parking.
 - Irse z auta widziała, że żołnierze wycofali się z holu, a coś rozdarło główne wejście.
-- Kate i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem. Ci zamknięci byli stawką w każdej propozycji MG do ostatniego X; przy wybranym X posąg zmienił cel i oni też ocaleli.
+- Kate i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem. Zamknięci byli stawką tylko w pierwszej propozycji MG do ostatniego X (ich śmierć albo Irse). Tej opcji nie wybrałyśmy, a po odejściu posągu nic im już nie groziło i spokojnie ich uratowałyśmy.
 - Zrobiło się ciemno, włączyły się reflektory i widać było, jak posąg idzie przez parking w stronę miejsca, gdzie Irse zostawiła Idę i dzieciaka.
 - Irse wjechała w niego pancernym SUV-em i wyskoczyła. Posąg położył się na masce i zgiął całe auto. Irse strzeliła w auto i wybuchło. Posąg wstał, ale odwrócił się i przestał iść: Ida była już za daleko, więc wybrał inny, bliższy cel i zszedł do podziemi.
 - Na miejscu został przebity sufit, zaklejony błoną z brązu.
