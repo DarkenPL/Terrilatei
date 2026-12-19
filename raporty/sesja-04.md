@@ -169,7 +169,7 @@ Po sesji MG opowiedział, co działo się w Szemrotach. Postacie mogą to częś
 - To, co jest pod spodem, wydziela energię Ixion: mutującą, amalgamującą. To, co robił posąg, to nic w porównaniu z tym, co jest za murem. MG porównał to do Resident Evil i do zabetonowanego, niesprawnego reaktora, o którym wiedział tylko ktoś, kto nie żyje.
 - To miejsce przecieka, nie w górę i nie na boki, ale w dół, do źródeł geotermalnych. Stąd rośnie temperatura. Nikt o tym nie wiedział; wykryto to dzięki próbkom, które wysłałyśmy (krata, szczury, ludzie), bo dostałyśmy najlepszy możliwy sprzęt.
 - Wiesława czuła się winna i dlatego wydawała darmowe jedzenie. Mieszkała dosłownie nad bunkrem i pilnowała wejścia. Kiedy Ida zaczęła tam grzebać, Wiesława spanikowała i wysadziła dom.
-- Ida znalazła na dole skażone artefakty. Jeden dzieciak wyniósł jeden z nich (to ta puszka). To problem raczej na poziomie „dzieciaki ratują inne dzieciaki”, w klimacie Stranger Things, nie na poziomie naszych postaci.
+- Ida znalazła na dole skażone artefakty. Jeden dzieciak wyniósł jeden z nich w jakimś opakowaniu; może to być ta puszka. To problem raczej na poziomie „dzieciaki ratują inne dzieciaki”, w klimacie Stranger Things, nie na poziomie naszych postaci.
 - Posąg to proxy Sowińskiego. Napędzają go emocje mieszkańców, a kierunek nadaje pierwotna intencja; Sowiński był magiem. Nie jest istotą per se, ma instynkt zamykania wszystkiego, co ma zostać zapomniane.
 - Torując sobie drogę do bunkra ze sprzętem, otworzyłyśmy wszystkie przejścia; to pierwsze zwróciło uwagę posągu. Bez nas nie aktywowałby się tej nocy. Ludzie Kseni, spawając drzwi, robili to, czego chciał posąg.
 - Ida mu przeszkadzała, bo otwierała przejścia, i chciał ją zabić. Na naszych X-ach wybrał ją jako cel zamiast łatać podziemia. Zużywał własne ciało na zabezpieczanie przejść.
@@ -187,7 +187,7 @@ Po sesji MG opowiedział, co działo się w Szemrotach. Postacie mogą to częś
 Sprawa Szemrot jest zamknięta; jeśli wrócimy do tych postaci, zostają takie tropy.
 
 - [ ] Odrobić dług u Kseni Radlic: zadanie dla niej, zlecone przez szefową.
-- [ ] Odzyskać skażony artefakt (puszkę), który wyniósł dzieciak z młodzieży.
+- [ ] Odzyskać skażony artefakt, który dzieciak z młodzieży wyniósł w jakimś opakowaniu (może w tej puszce).
 - [ ] Ustalić, co robi „szara mysz” i czego od nas chciała.
 - [ ] Załatwić leczenie łącza Irse i nowy sprzęt w miejsce spalonego auta.
 - [ ] Śledzić stan Idy po operacji i Mareczka.
