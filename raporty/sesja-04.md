@@ -18,7 +18,7 @@ Czego się dowiedziałyśmy:
 - Posąg Sowińskiego chodzi naprawdę. Rozrywa sufity, porusza się czasem na trzech kończynach i zabija cienkimi jak igły nićmi, których prawie nie widać. Celował w Idę.
 - Po wybuchu auta posąg odwrócił się i zszedł do podziemi. Dziurę w suficie zakleiła znana nam błona z brązu.
 - Badania z próbek, które wysłałyśmy, wykazały w Szemrotach śladowe ilości energii Ixion. Coś zamurowanego pod miastem przecieka w dół, do źródeł geotermalnych; stąd rośnie temperatura.
-- Ksenia oskarżyła nas o zniszczenie jej mienia i Terriletea musi coś dla niej zrobić. Do danych z jej badań straciłyśmy dostęp.
+- Drony pod ziemią należały do Kseni. Ksenia oskarżyła nas o zniszczenie jej mienia i na polecenie szefowej musimy coś dla niej zrobić. Do danych z jej badań straciłyśmy dostęp.
 
 ## Drużyna
 
@@ -36,7 +36,7 @@ Przy wyjściu z podziemi czekało na nas dwóch ludzi Kseni, którzy próbowali 
 Droga powrotna była szybsza niż w tamtą stronę, bo przejścia już przecięłyśmy. Irse czuje się jak po ciężkiej imprezie, więc Leon pomaga jej iść, a ona zdaje się na nas. Po drodze leżą dwa niedziałające drony, jeden naziemny, drugi latający, rozbity o ścianę; skromniejsze niż te, które do nas strzelały. Fafik cieszy się, że wychodzimy, jak przed spacerem.
 
 - Zza drzwi na klatkę schodową słychać kłótnię dwóch osób: „pospiesz się z tym spawaniem”, „nie działa to gówno”. Ktoś chce zaspawać wejście, ale elektronika w palniku nie działa.
-- Elektronika szwankuje wszystkim, ale Kate ma sprzęt do skrajnie złych warunków i odpaliła czujnik ciepła. Za drzwiami są na pewno tylko dwie osoby; czy ktoś jest wyżej na klatce, nie wiadomo.
+- Elektronika szwankuje wszystkim, ale Kate ma sprzęt do skrajnie złych warunków i odpaliła czujnik ciepła. Za drzwiami są na pewno tylko dwie osoby; czy ktoś jest wyżej na klatce, nie wiadomo. Pod ziemią jest około 50 stopni, a źródło ciepła zostało za nami.
 - Fafik ogonem wskazuje źródło niepokoju gdzieś za nami, ale teraz bardziej cieszy się z wyjścia niż boi.
 - Kate otworzyła drzwi. Jeden z ludzi stoi z karabinem na pasie jak wartownik, drugi przy palniku z podwójną butlą.
 - Kate zapytała, co się tu dzieje i na jakiej podstawie zamykają wejście, skoro teren nie jest zabezpieczony. Prawie zamknęli ekipę ratunkową pod ziemią.
@@ -62,6 +62,8 @@ Pula: **Tr +3Vr**, czyli Trudny, z 3 uznaniowymi (6 V, 8 X, 3 Vr). MG dorzucił 
 | --- | --- | --- |
 | 1 | V | Żołnierz: sprawdzają dół, bo szefowa widzi tu kasę, ale na razie same straty; wysłali drony i wszystkie padły. Drugi go ucisza, że nie dostanie premii na święta (z nagrania) |
 
+Zapytany, na czym Ksenia widzi tu kasę, żołnierz zasugerował coś osobistego.
+
 Przy postoju Luna zbadała Idę i dzieciaka. Ida wygląda jak okaz zdrowia, co jest bardzo podejrzane. Dzieciak wygląda gorzej, niż się czuje: ma głównie otarcia.
 
 ## Ksenia w holu term
@@ -71,9 +73,9 @@ Ksenia przeniosła operację do holu term; na nasz widok wpadła we wściekłoś
 Hałas na klatce ściągnął trzech uzbrojonych ludzi, którzy podnieśli broń. Przez krótkofalówkę słychać było głos Kseni. Hol term to teraz warsztat: rozłożony sprzęt, naprawa dronów, wszystko w większym rozgardiaszu niż w penthousie.
 
 - Kate zapytała Ksenię, czyja zgoda pozwala jej zamykać drzwi i przeszkadzać w akcji ratunkowej. Ksenia przerwała: „zamknij pysk”, to jej teren, kupiła te termy i może robić, co chce. Kazała rzucić broń i strzeliła ostrzegawczo w sufit.
-- Według MG nikt z jej ludzi nie posunąłby się do takiej eskalacji. To była reakcja Kseni na nas: już nas nie lubi, a nasze teksty sypały sól na ranę. O tym, co zrobiłyśmy z dronami, jeszcze nie wiedziała.
-- Irse w zimnej furii chciała rozbroić strzelającego, ale MG uznał, że w jej stanie i przy ludziach z karabinami byłaby jedną z ostatnich osób, które powinny tego próbować. Zacisnęła tylko dłoń na przedramieniu Leona.
-- Asystentka Kseni, „szara mysz”, dawała nam oczami znaki, jakby chciała wbić Ksenii nóż w plecy.
+- Według MG nikt z jej ludzi nie posunąłby się do takiej eskalacji. To była reakcja Kseni na nas: już nas nie lubi. Kate trzymała na wierzchu spore części dronów, ale Ksenia ich jeszcze nie zauważyła.
+- Irse w zimnej furii chciała doskoczyć do żołnierza z bronią i go rozbroić, ale MG uznał, że w jej stanie i przy ludziach z karabinami byłaby jedną z ostatnich osób, które powinny tego próbować. Zacisnęła tylko dłoń na przedramieniu Leona.
+- Asystentka Kseni, „szara mysz”, dawała nam oczami znaki, jakby chciała wbić Kseni nóż w plecy.
 - Kate próbowała przejąć dowodzenie nad żołnierzami („rzućcie broń, nie chcemy eskalacji”), ale to ludzie Kseni i słuchają jej.
 - Luna rozbrajała się bardzo powoli, żeby kupić czas „szarej myszy”. MG zaproponował pulę na to, żeby asystentka zaczęła działać, i ostrzegł, że X-y nie będą łagodne. Uznałyśmy, że Ksenia nas nie zabije, bo jesteśmy tu legalnie, a agencja by nas szukała, i nie losowałyśmy.
 - Oddałyśmy sprzęt. Kate zaznaczyła, że jest ubezpieczony.
@@ -84,10 +86,10 @@ Zamknięto nas w pokoju odnowy; przez drzwi przekonałyśmy strażników, żeby 
 
 W pokoju są dwa łóżka do masażu, świece i przyciemnione światło. Ktoś z żołnierzy zostawił nam proteinowe batony i kanapkę z automatu. Irse położyła się, żeby dojść do siebie.
 
-- Kate prosiła o kontakt z Terriletą. Luna zagrała pod publiczkę: zaraz ją zabije szefowa ściągnięta z urlopu, żeby nas szukać.
-- Strażnik odpowiedział „siedźcie cicho”, a drugi go upomniał. Zawodowcy by milczeli, więc wiemy, że ktoś po drugiej stronie się przejmuje.
+- Kate prosiła o kontakt z Terrileteą, a strażnik odpowiedział „siedźcie cicho”. Drugi go upomniał. Zawodowcy by milczeli, więc wiemy, że ktoś po drugiej stronie się przejmuje.
+- Luna zagrała pod publiczkę: zaraz ją zabije szefowa ściągnięta z urlopu, żeby nas szukać. Kate na głos zapytała dzieciaka, czy rodzice wiedzą, gdzie jest.
 - Strażnicy kłócili się szeptem: cała akcja im śmierdzi, a do tego mieli nie gadać z centralą. Nie wiemy, na ile ta operacja jest legalna.
-- Fafik wziął dzieciaka za rękę i odprowadził w kąt naprzeciwko Idy. Nie warczy ani nie ucieka, po prostu przestawia stado tak, żeby najsłabszy był bezpieczniej.
+- Fafik wyczuwa promieniowanie. Wziął dzieciaka za rękę i odprowadził w kąt naprzeciwko Idy, próbował też odciągnąć Irse. Nie warczy ani nie ucieka, więc to nic bardzo silnego: po prostu przestawia stado tak, żeby najsłabsi byli bezpieczniej.
 - MG: Ida nie jest w porządku. Teraz nie jest zagrożeniem, ale jeśli zostaniemy z nią dłużej w jednym pokoju, coś nam się stanie. Luna badała ją sprzętem, który pod ziemią wariował; sprzęt do porządnego badania przyjdzie rano.
 - Dzieciak jest w gorszym stanie emocjonalnym niż Ida, ale godzina z psem powinna pomóc.
 - Kate przekonywała strażników, że mamy pacjentkę w potrzebie i umrze, jeśli szybko nie skontaktujemy się z placówką. Nie chciała mówić o skażeniu, żeby nas nie zamknęli jeszcze szczelniej.
@@ -96,7 +98,7 @@ W pokoju są dwa łóżka do masażu, świece i przyciemnione światło. Ktoś z
 
 ### 3. Strażnicy za drzwiami
 
-Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr, 3 Vz, 1 Xz). W trakcie doszły 2 Vr za odgrywanie i 5 żetonów chaosu (Om): MG dał je po argumentach Kate o pacjentce i liczą się jak sukces, ale za ustaloną cenę „coś się będzie działo z Idą”. Wybrałyśmy 5 zamiast 3. MG dodał też 2 żetony Vp; z nagrania nie wynika jasno, czym są. Wynik: strażnik się przejął i poszedł kogoś zawiadomić. Cena z Idą się nie uruchomiła: żetony chaosu były tylko potencjałem, który mógł się zrealizować mocniej, a jedyny wylosowany Om został anulowany.
+Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr, 3 Vz, 1 Xz). W trakcie doszły 2 Vr za odgrywanie i 5 żetonów chaosu (Om): MG dał je po argumentach Kate o pacjentce i liczą się jak sukces, ale za ustaloną cenę „coś się będzie działo z Idą”. Wybrałyśmy 5 zamiast 3. MG dodał też 2 żetony Vp; z nagrania nie wynika jasno, czym są. Ciągnęły: Luna (1 i 2), Kate i Finka naraz (3). Wynik: strażnik się przejął i poszedł kogoś zawiadomić. Cena z Idą się nie uruchomiła: żetony chaosu były tylko potencjałem, który mógł się zrealizować mocniej, a jedyny wylosowany Om został anulowany.
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |
@@ -111,13 +113,14 @@ Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr
 
 Na termy wszedł posąg Sowińskiego; uratowałyśmy cywilów, rannego żołnierza i dzieci, ale straciłyśmy auto i sprzęt.
 
-Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej wyrzutni. Drzwi otworzył przerażony żołnierz Kseni, rzucił nam pistolet i kazał uciekać. Wskazał boczne wyjście i został, żeby nas osłaniać. Nasz sprzęt jest w aucie, więc najpierw cywile, potem auto.
+Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej wyrzutni. Drzwi otworzył przerażony żołnierz Kseni, rzucił nam pistolet i kazał uciekać. Wskazał boczne wyjście i został, żeby nas osłaniać. Odebranego sprzętu nie szukamy, resztę wyposażenia mamy w aucie, więc najpierw cywile, potem auto.
 
-- Po drodze chowa się obsługa term, przerażona, bez pojęcia, co się dzieje. Gości już nie ma. MG uprzedził: jeśli zaczniemy ratować ludzi, może być problem. Kate jako ratownik nie przeszła obojętnie.
+- Po drodze chowa się obsługa term, przerażona, bez pojęcia, co się dzieje. Gości już nie ma. MG uprzedził: jeśli zaczniemy ratować ludzi, może być problem. Kate jako ratownik nie przeszła obojętnie. Pistolet od żołnierza dała Irse.
 - Żołnierz, który nas osłaniał, został ciężko ranny. Luna wróciła po niego i go ustabilizowała; nazwała go Mareczek, i tak już zostało. Reszta ludzi Kseni się wycofała, więc nie ma osłony ogniowej.
+- MG zaproponował wyjście bez losowania: bierzemy Mareczka i dzieci, a cywilów zostawiamy. Odmówiłyśmy i ratowałyśmy cywilów dalej.
 - Irse wyprowadziła Idę i dzieciaka i zostawiła ich w bezpiecznym miejscu pod opieką rozgarniętego cywila. Początkowo Irse i Finka myślały, że dzieci jest więcej, dlatego Leon, postać Finki, też miał iść, ale zedytowaliśmy fikcję i Leon tam nigdy nie poszedł.
-- Leon wpadł na pomysł, żeby podjechać autem bliżej. MG nazwał to jednym z bardziej błyskotliwych pomysłów sesji. Irse rozważała zastrzyk adrenaliny z auta, ale MG ostrzegł: kilkanaście minut działania, a dłużej to prawie pewna śmierć. Ostatecznie usiadła za kierownicą.
 - Coś zawaliło się między Luną z Mareczkiem a resztą. Luna z bliska zobaczyła Sowińskiego: posąg rozdziera sufit głową, chodzi czasem na trzech kończynach, bo nie ma dłoni aż do przedramienia. Kiedy ktoś do niego strzela, tylko celuje kończyną i ten człowiek pada. Przy zmianie kąta widać migające, bardzo cienkie nici jak igły.
+- Leon wpadł na pomysł, żeby podjechać autem bliżej. MG nazwał to jednym z bardziej błyskotliwych pomysłów sesji. Irse rozważała zastrzyk adrenaliny z auta, ale MG ostrzegł: kilkanaście minut działania, a dłużej to prawie pewna śmierć. Ostatecznie usiadła za kierownicą.
 - Posąg przystanął, spojrzał na budynek, z którego wyszła Luna, wodził wzrokiem za czymś przez ścianę, a potem spojrzał na parking.
 - Irse z auta widziała, że żołnierze wycofali się z holu, a coś rozdarło główne wejście.
 - Kate i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem.
@@ -127,7 +130,7 @@ Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej 
 
 ### 4. Ucieczka z term
 
-Pula: **Ex Z +2 +2Vr**, czyli Ekstremalny, z Zasobem i 4 uznaniowymi (3 V, 10 X, 4 Vr, 3 Vz, 1 Xz). Jeden MG dał za scenę, w której Kate wynosi na plecach najgłośniejszego cywila; w trakcie doszły 2 Vr za plan z autem i za taranowanie posągu. MG ustalił trzy poziomy sukcesu przy cywilach: łatwo dostępni, prawie wszyscy, nawet niechętni. Wynik: Mareczek, dzieci i większość cywilów uratowani, posąg zszedł pod ziemię, a my mamy dług u Kseni. Konflikt niezakończony.
+Pula: **Ex Z +2 +2Vr**, czyli Ekstremalny, z Zasobem i 4 uznaniowymi (3 V, 10 X, 4 Vr, 3 Vz, 1 Xz). Jeden MG dał za scenę, w której Kate wynosi na plecach najgłośniejszego cywila; w trakcie doszły 2 Vr za plan z autem i za taranowanie posągu. MG ustalił trzy poziomy sukcesu przy cywilach: łatwo dostępni, prawie wszyscy, nawet niechętni. Ciągnęły: Irse (1, 4, 9, 10), Luna (2), Kate (5, 6, 8), Finka (7); wiersz 3 Luna albo Kate. Wynik: Mareczek, dzieci i większość cywilów uratowani, posąg zszedł pod ziemię, a my mamy dług u Kseni. Konflikt niezakończony.
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |
@@ -144,11 +147,11 @@ Pula: **Ex Z +2 +2Vr**, czyli Ekstremalny, z Zasobem i 4 uznaniowymi (3 V, 10 X,
 | 9 | Vz | Irse opóźnia Sowińskiego maską auta |
 | 10 | X | Będziemy przydupasami Kseni Radlic |
 
-Przy ostatnim X MG najpierw dał Irse wybór: przekierowuje posąg, ale ginie ona albo zamknięci cywile. Część z nas była za poświęceniem postaci, część nie. MG przypomniał, że wybór należy do osoby, która ciągnęła, a skoro nie ma zgody, wymyśli inny. Po przerwie dał dwa X do wyboru: połowa cywilów nie da się jutro przebadać, bo będziemy dla nich „grupą rozpierdolu”, albo za zepsucie akcji Kseni Terriletea musi coś dla niej zrobić. Wybrałyśmy Ksenię. Każdy z tych X oznacza, że posąg zmienia cel.
+Przy ostatnim X MG najpierw dał Irse wybór: przekierowuje posąg, ale ginie ona albo zamknięci cywile. Część z nas była za poświęceniem postaci, część nie. MG przypomniał, że wybór należy do osoby, która ciągnęła, a skoro nie ma zgody, wymyśli inny. Po przerwie dał dwa X do wyboru: połowa cywilów nie da się jutro przebadać, bo będziemy dla nich „grupą rozpierdolu”, albo za zepsucie akcji Kseni musimy coś dla niej zrobić. Wybrałyśmy Ksenię. Każdy z tych X oznacza, że posąg zmienia cel.
 
 ## Następny dzień
 
-Większość ludzi przeżyła, Ida jest w ciężkim stanie, a my podpadłyśmy Ksenii.
+Większość ludzi przeżyła, Ida jest w ciężkim stanie, a my podpadłyśmy Kseni.
 
 Zginęło dużo żołnierzy Kseni. Według MG to cud, że praktycznie nikt poza nimi.
 
@@ -158,7 +161,7 @@ Zginęło dużo żołnierzy Kseni. Według MG to cud, że praktycznie nikt poza 
 - Ida w końcu zasnęła, pewnie po środkach nasennych od Luny. Przechodzi mocną przemianę anomalną i potrzebuje operacji, ale przeżyje.
 - Ida trochę nas napromieniowała, ale nic poważnego.
 - Po wybuchach przyjechała jeszcze inna ekipa, a na briefing przyleciała szefowa. Była wściekła, że narobiłyśmy problemów.
-- Ksenia oskarżyła nas o zniszczenie jej mienia i dowody wskazują na nas. Terriletea musi coś dla niej zrobić, ale ponieważ praktycznie nikt nie zginął, PR-owo wyszło dobrze.
+- Ksenia oskarżyła nas o zniszczenie jej mienia, najpewniej jej dronów, i dowody wskazują na nas. Szefowa sama ma przez to kłopoty, bo na naszą akcję zezwoliła, więc z jej polecenia musimy coś dla Kseni zrobić; w tej sytuacji to łaskawe rozwiązanie. Ponieważ praktycznie nikt poza ludźmi Kseni nie zginął, PR-owo wyszło dobrze.
 - Do danych z badań Kseni straciłyśmy dostęp. Nie przyszedł PDF, tylko link do jej serwera, i dostęp nam odcięto.
 
 ## Kulisy od MG
@@ -166,21 +169,22 @@ Zginęło dużo żołnierzy Kseni. Według MG to cud, że praktycznie nikt poza 
 Po sesji MG opowiedział, co działo się w Szemrotach. Postacie mogą to częściowo zgadywać; reszta to wiedza graczek.
 
 - Pod Szemrotami coś zamurowano. Zrobili to ludzie pod dowództwem Sowińskiego, bohatera tego miejsca, m.in. Wiesława. Sowiński nie żyje, a tylko on wiedziałby, co tam jest.
-- To, co jest pod spodem, wydziela energię Ixion: mutującą, amalgamującą. To, co robił posąg, to nic w porównaniu z tym, co jest za murem. MG porównał to do Resident Evil i do zabetonowanego, niesprawnego reaktora, o którym wiedział tylko ktoś, kto nie żyje.
-- To miejsce przecieka, nie w górę i nie na boki, ale w dół, do źródeł geotermalnych. Stąd rośnie temperatura. Nikt o tym nie wiedział; wykryto to dzięki próbkom, które wysłałyśmy (krata, szczury, ludzie), bo dostałyśmy najlepszy możliwy sprzęt.
+- To, co jest pod spodem, wydziela energię Ixion: mutującą, amalgamującą. To, co robił posąg, to nic w porównaniu z tym, co jest za murem. MG porównał to do Resident Evil: trupy ludzi wyrzucone do bunkra i zamurowane. Porównał to też do zabetonowanego, niesprawnego reaktora, o którym wiedział tylko ktoś, kto nie żyje.
+- To miejsce przecieka, nie w górę i nie na boki, ale w dół, do źródeł geotermalnych. Stąd rośnie temperatura. Nikt o tym nie wiedział; wykryto to dzięki próbkom, które wysłałyśmy (m.in. próbki od ludzi i szczury), bo dostałyśmy najlepszy możliwy sprzęt.
 - Wiesława czuła się winna i dlatego wydawała darmowe jedzenie. Mieszkała dosłownie nad bunkrem i pilnowała wejścia. Kiedy Ida zaczęła tam grzebać, Wiesława spanikowała i wysadziła dom.
 - Ida znalazła na dole skażone artefakty. Jeden dzieciak wyniósł jeden z nich w jakimś opakowaniu; może to być ta puszka. To problem raczej na poziomie „dzieciaki ratują inne dzieciaki”, w klimacie Stranger Things, nie na poziomie naszych postaci.
-- Posąg to proxy Sowińskiego. Napędzają go emocje mieszkańców, a kierunek nadaje pierwotna intencja; Sowiński był magiem. Nie jest istotą per se, ma instynkt zamykania wszystkiego, co ma zostać zapomniane.
-- Torując sobie drogę do bunkra ze sprzętem, otworzyłyśmy wszystkie przejścia; to pierwsze zwróciło uwagę posągu. Bez nas nie aktywowałby się tej nocy. Ludzie Kseni, spawając drzwi, robili to, czego chciał posąg.
+- Posąg to proxy Sowińskiego. Napędzają go emocje mieszkańców, a kierunek nadaje pierwotna intencja; Sowiński był magiem. Nie jest istotą per se, ma instynkt zamykania wszystkiego, co ma zostać zapomniane. Uruchomiła go emocjonalnie sprawa matki i córki, która przebiła pewną barierę.
+- Torując sobie drogę do bunkra ze sprzętem, otworzyłyśmy wszystkie przejścia; to pierwsze zwróciło uwagę posągu. Bez nas nie aktywowałby się tej nocy. Każąc zabezpieczyć i zaspawać wejścia, żeby nikt tam nie wchodził, robiłyśmy to, czego chciał posąg.
 - Ida mu przeszkadzała, bo otwierała przejścia, i chciał ją zabić. Na naszych X-ach wybrał ją jako cel zamiast łatać podziemia. Zużywał własne ciało na zabezpieczanie przejść.
 - Gdyby nas tu nie było, posąg wyciąłby wszystkich i masa cywilów by zginęła.
-- Jedyną dyskusyjną decyzją było czekanie w zamknięciu, choć MG przyznał, że z naszej perspektywy to było logiczne. Grałyśmy we mgle.
+- Dzięki szybkiemu zejściu do podziemi miałyśmy sporo czasu przed aktywacją Sowińskiego; zjadło go czekanie w zamknięciu. To była jedyna dyskusyjna decyzja, choć MG przyznał, że z naszej perspektywy była logiczna. Grałyśmy we mgle.
+- Z holu dało się wyjść rozmową. Ksenia już podejrzewała, że za zniszczeniem jej dronów stoimy my, a nasze teksty sypały sól na ranę, więc postanowiła, że nam to nie ujdzie.
 - Sygnał od „szarej myszy” był celowo nieoczywisty. Gdybyśmy w to weszły, zrobiłoby się grubo i ciekawie; może to wróci.
 - Ksenia nie jest zła, tylko wkurzająca: bardzo oddana sprawie i ma w nosie ludzi. Nie poświęca ich, po prostu zamiast pozwoleń woli przekupić. Gdybyśmy jej nie rozjuszyły, dowiedziałybyśmy się dużo więcej o niej i jej badaniach. Dla kogo pracuje, to sprawa dla zarządu.
 - Szefowa Terriletei jest częściowo wzorowana na Magdzie Gessler.
 - Z puszką chodziło głównie o powstrzymanie dzieci; sama puszka była dodatkiem.
 - MG docenił decyzje Irse: postać powstała z jej wyborów na tej sesji. Irse grała kogoś przesadnie dobrego, kto poświęca siebie i sprzęt, bo chce wierzyć, że świat nie jest aż tak zepsuty.
-- Wątki o tym, skąd ta nienawiść i co się tu naprawdę dzieje, wystarczyłyby na całą kampanię. MG sam nie ma na nie wszystkich odpowiedzi.
+- Wątki o tym, skąd ta nienawiść, co z Noktianami (w nagraniu niewyraźnie) i co się tu naprawdę dzieje, wystarczyłyby na całą kampanię. MG sam nie ma na nie wszystkich odpowiedzi.
 
 ## Otwarte wątki
 
@@ -189,6 +193,7 @@ Sprawa Szemrot jest zamknięta; jeśli wrócimy do tych postaci, zostają takie 
 - [ ] Odrobić dług u Kseni Radlic: zadanie dla niej, zlecone przez szefową.
 - [ ] Odzyskać skażony artefakt, który dzieciak z młodzieży wyniósł w jakimś opakowaniu (może w tej puszce).
 - [ ] Ustalić, co robi „szara mysz” i czego od nas chciała.
+- [ ] Ustalić, co się stało z dronem, dyskiem z drona i częściami dronów, które oddałyśmy z resztą sprzętu.
 - [ ] Załatwić leczenie łącza Irse i nowy sprzęt w miejsce spalonego auta.
 - [ ] Śledzić stan Idy po operacji i Mareczka.
 
@@ -198,6 +203,7 @@ Pytania bez odpowiedzi: co dokładnie jest zamurowane pod Szemrotami; czy przeci
 
 - To była ostatnia sesja tej przygody.
 - Następny termin ustalimy: piszcie MG swoje wolne terminy.
+- Poprosiłyśmy MG o poprowadzenie wątku Kseni; MG: „Bardzo chętnie”.
 - Login do aplikacji z żetonami na tę sesję to „szemroty”.
 - Opisy żetonów, których nie było w aplikacji, odtworzyłam z nagrania; takie wiersze mają dopisek „(z nagrania)”.
 - Mareczek to żołnierz Kseni, nie sierżant Marek Obuch z posterunku.
