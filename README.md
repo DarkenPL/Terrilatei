@@ -37,6 +37,6 @@ Folder [`mg/`](mg/) jest **tylko dla MG** i zawiera spoilery. Graczki, nie zagl�
 
 ## Jak powstają raporty
 
-**Od sesji 4 raporty powstają i są poprawiane bezpośrednio w repo**, w plikach `raporty/sesja-NN.md`. Google Docs nie jest już źródłem raportów. Raport pisze się z transkryptu nagrania i zapisu żetonów, a potem commituje razem z wpisem na liście raportów w tym README.
+**Od sesji 4 raporty powstają i są poprawiane bezpośrednio w repo**, w plikach `raporty/sesja-NN.md`. Google Docs nie jest już źródłem raportów. Raport pisze się z transkryptu nagrania i zapisu żetonów, z pomocą wersji pośrednich (dziennik mechaniki, oś czasu), potem przechodzi niezależną recenzję i pytania do MG. Razem z nim aktualizuje się listę raportów, sekcję „Gdzie jesteśmy” i `podsumowanie.md`. Szczegóły kroków: CLAUDE.md, sekcja „Proces tworzenia raportu”.
 
 Raporty z sesji 1–3 powstały jeszcze w Google Docs i przeszły do repo skryptem `narzedzia/synchronizuj_docs.py`. Skrypt, jego testy i plik `narzedzia/stan_synchronizacji.json` zostają jako archiwum tej metody; GitHub Actions uruchamia już tylko testy skryptu, bez kontroli zgodności raportów z Docs.
