@@ -98,7 +98,7 @@ Przerywana linia to droga przez targowisko: 5 minut, w tłumie 10. Termy są poz
 | sierżant Marek Obuch | Miejscowy posterunek | Zamknął sprawę pożaru (instalacja); zawiózł Xaviera do przychodni |
 | Ksenia Radlic | Aurum | Wrogo nastawiona; drużyna ma u niej dług |
 | asystentka Kseni | „Szara mysz”, cicha, ambitna | W holu dawała nam znaki, jakby chciała zdradzić Ksenię |
-| Mareczek | Żołnierz Kseni (nie sierżant Obuch) | Wypuścił nas i osłaniał; Luna go uratowała, żyje w ciężkim stanie |
+| Mareczek | Żołnierz Kseni (nie sierżant Obuch) | Pilnował nas, poszedł kogoś zawiadomić, potem wypuścił nas i osłaniał; Luna go uratowała, żyje w ciężkim stanie |
 | Tosia | Z młodzieży | Powstrzymała młodzież przed zejściem do podziemi |
 | Bartek | Ochroniarz term, „jedną nogą” z młodzieży | Z Tosią |
 | dzieciak z młodzieży | Ok. 13 lat | Wyprowadzony z podziemi i z term, cały |

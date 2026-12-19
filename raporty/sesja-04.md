@@ -98,7 +98,7 @@ W pokoju są dwa łóżka do masażu, świece i przyciemnione światło. Ktoś z
 
 ### 3. Strażnicy za drzwiami
 
-Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr, 3 Vz, 1 Xz). W trakcie doszły 2 Vr za odgrywanie i 5 żetonów chaosu (Om): MG dał je po argumentach Kate o pacjentce i liczą się jak sukces, ale za ustaloną cenę „coś się będzie działo z Idą”. Wybrałyśmy 5 zamiast 3. MG dodał też 2 żetony Vp; z nagrania nie wynika jasno, czym są. Ciągnęły: Luna (1 i 2), Kate i Finka naraz (3). Wynik: strażnik się przejął i poszedł kogoś zawiadomić. Cena z Idą się nie uruchomiła: żetony chaosu były tylko potencjałem, który mógł się zrealizować mocniej, a jedyny wylosowany Om został anulowany.
+Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr, 3 Vz, 1 Xz). W trakcie doszły 2 Vr za odgrywanie i 5 żetonów chaosu (Om): MG dał je po argumentach Kate o pacjentce i liczą się jak sukces, ale za ustaloną cenę „coś się będzie działo z Idą”. Wybrałyśmy 5 zamiast 3. MG dodał też 2 żetony Vp; z nagrania nie wynika jasno, czym są. Ciągnęły: Luna (1 i 2) i Kate (3); równoczesne kliknięcie Finki wylosowało Om, który anulowano. Wynik: strażnik się przejął i poszedł kogoś zawiadomić. Cena z Idą się nie uruchomiła: żetony chaosu były tylko potencjałem, który mógł się zrealizować mocniej, a jedyny wylosowany Om został anulowany.
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |
@@ -113,7 +113,7 @@ Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr
 
 Na termy wszedł posąg Sowińskiego; uratowałyśmy cywilów, rannego żołnierza i dzieci, ale straciłyśmy auto i sprzęt.
 
-Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej wyrzutni. Drzwi otworzył przerażony żołnierz Kseni, rzucił nam pistolet i kazał uciekać. Wskazał boczne wyjście i został, żeby nas osłaniać. Odebranego sprzętu nie szukamy, resztę wyposażenia mamy w aucie, więc najpierw cywile, potem auto.
+Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej wyrzutni. Drzwi otworzył przerażony żołnierz Kseni, ten sam strażnik, który wcześniej poszedł kogoś zawiadomić (później Luna nazwała go Mareczkiem); rzucił nam pistolet i kazał uciekać. Wskazał boczne wyjście i został, żeby nas osłaniać. Odebranego sprzętu nie szukamy, resztę wyposażenia mamy w aucie, więc najpierw cywile, potem auto.
 
 - Po drodze chowa się obsługa term, przerażona, bez pojęcia, co się dzieje. Gości już nie ma. MG uprzedził: jeśli zaczniemy ratować ludzi, może być problem. Kate jako ratownik nie przeszła obojętnie. Pistolet od żołnierza dała Irse.
 - Żołnierz, który nas osłaniał, został ciężko ranny. Luna wróciła po niego i go ustabilizowała; nazwała go Mareczek, i tak już zostało. Reszta ludzi Kseni się wycofała, więc nie ma osłony ogniowej.
@@ -123,7 +123,7 @@ Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej 
 - Leon wpadł na pomysł, żeby podjechać autem bliżej. MG nazwał to jednym z bardziej błyskotliwych pomysłów sesji. Irse rozważała zastrzyk adrenaliny z auta, ale MG ostrzegł: kilkanaście minut działania, a dłużej to prawie pewna śmierć. Ostatecznie usiadła za kierownicą.
 - Posąg przystanął, spojrzał na budynek, z którego wyszła Luna, wodził wzrokiem za czymś przez ścianę, a potem spojrzał na parking.
 - Irse z auta widziała, że żołnierze wycofali się z holu, a coś rozdarło główne wejście.
-- Kate i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem.
+- Kate i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem. Ci zamknięci byli stawką w każdej propozycji MG do ostatniego X; przy wybranym X posąg zmienił cel i oni też ocaleli.
 - Zrobiło się ciemno, włączyły się reflektory i widać było, jak posąg idzie przez parking w stronę miejsca, gdzie Irse zostawiła Idę i dzieciaka.
 - Irse wjechała w niego pancernym SUV-em i wyskoczyła. Posąg położył się na masce i zgiął całe auto. Irse strzeliła w auto i wybuchło. Posąg wstał, ale odwrócił się i przestał iść: Ida była już za daleko, więc wybrał inny, bliższy cel i zszedł do podziemi.
 - Na miejscu został przebity sufit, zaklejony błoną z brązu.
@@ -180,6 +180,7 @@ Po sesji MG opowiedział, co działo się w Szemrotach. Postacie mogą to częś
 - Dzięki szybkiemu zejściu do podziemi miałyśmy sporo czasu przed aktywacją Sowińskiego; zjadło go czekanie w zamknięciu. To była jedyna dyskusyjna decyzja, choć MG przyznał, że z naszej perspektywy była logiczna. Grałyśmy we mgle.
 - Z holu dało się wyjść rozmową. Ksenia już podejrzewała, że za zniszczeniem jej dronów stoimy my, a nasze teksty sypały sól na ranę, więc postanowiła, że nam to nie ujdzie.
 - Sygnał od „szarej myszy” był celowo nieoczywisty. Gdybyśmy w to weszły, zrobiłoby się grubo i ciekawie; może to wróci.
+- Dla MG od początku było pewne, że zniszczone „mienie” Kseni to jej drony; my tego pewne nie byłyśmy.
 - Ksenia nie jest zła, tylko wkurzająca: bardzo oddana sprawie i ma w nosie ludzi. Nie poświęca ich, po prostu zamiast pozwoleń woli przekupić. Gdybyśmy jej nie rozjuszyły, dowiedziałybyśmy się dużo więcej o niej i jej badaniach. Dla kogo pracuje, to sprawa dla zarządu.
 - Szefowa Terriletei jest częściowo wzorowana na Magdzie Gessler.
 - Z puszką chodziło głównie o powstrzymanie dzieci; sama puszka była dodatkiem.
