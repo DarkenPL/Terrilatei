@@ -36,7 +36,7 @@ Przy wyjściu z podziemi czekało na nas dwóch ludzi Kseni, którzy próbowali 
 Droga powrotna była szybsza niż w tamtą stronę, bo przejścia już przecięłyśmy. Irse czuje się jak po ciężkiej imprezie, więc Leon pomaga jej iść, a ona zdaje się na nas. Po drodze leżą dwa niedziałające drony, jeden naziemny, drugi latający, rozbity o ścianę; skromniejsze niż te, które do nas strzelały. Fafik cieszy się, że wychodzimy, jak przed spacerem.
 
 - Zza drzwi na klatkę schodową słychać kłótnię dwóch osób: „pospiesz się z tym spawaniem”, „nie działa to gówno”. Ktoś chce zaspawać wejście, ale elektronika w palniku nie działa.
-- Elektronika szwankuje wszystkim, ale Kate ma sprzęt do skrajnie złych warunków i odpaliła czujnik ciepła. Za drzwiami są dwie osoby, a klatka poza nimi jest czysta.
+- Elektronika szwankuje wszystkim, ale Kate ma sprzęt do skrajnie złych warunków i odpaliła czujnik ciepła. Za drzwiami są na pewno tylko dwie osoby; czy ktoś jest wyżej na klatce, nie wiadomo.
 - Fafik ogonem wskazuje źródło niepokoju gdzieś za nami, ale teraz bardziej cieszy się z wyjścia niż boi.
 - Kate otworzyła drzwi. Jeden z ludzi stoi z karabinem na pasie jak wartownik, drugi przy palniku z podwójną butlą.
 - Kate zapytała, co się tu dzieje i na jakiej podstawie zamykają wejście, skoro teren nie jest zabezpieczony. Prawie zamknęli ekipę ratunkową pod ziemią.
@@ -51,8 +51,8 @@ Pula: **Tr +2Vr**, czyli Trudny, z 2 uznaniowymi (6 V, 8 X, 2 Vr). Prowadziła K
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |
-| 1 | V | Sprzęt Kate działa mimo zakłóceń; za drzwiami są dwie osoby (z nagrania) |
-| 2 | V | Pewność, że na klatce poza nimi jest czysto (z nagrania) |
+| 1 | V | Sprzęt Kate działa mimo zakłóceń i pokazuje źródła ciepła za drzwiami (z nagrania) |
+| 2 | V | Pewność, że za drzwiami nie ma więcej niż dwie osoby (potwierdził MG) |
 
 ### 2. Podpytanie żołnierza
 
