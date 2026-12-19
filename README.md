@@ -26,6 +26,7 @@ Co zostaje, jeśli wrócimy do tych postaci:
 
 ### Raporty z sesji
 
+- [Raport zbiorczy z sesji 1–4](raporty/raport-zbiorczy-sesje-1-4.md) — cała przygoda po kolei: przebieg, rozwiązanie, wszystkie konflikty, bilans
 - [Sesja 1](raporty/sesja-01.md) — 25.09.2026: samosąd pod pomnikiem, przesłuchanie Xaviera, nagrania z kamer
 - [Sesja 2](raporty/sesja-02.md) — 2.10.2026: Ksenia Radlic, zgliszcza „Gulaszu”, pomnik, telefon z Centrali, stream Idy
 - [Sesja 3](raporty/sesja-03.md) — 16.10.2026: podziemia pod termami, drony, Ida i mur pod „Gulaszem”
