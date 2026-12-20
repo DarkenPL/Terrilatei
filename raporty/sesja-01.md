@@ -21,7 +21,7 @@ Oficjalnie jesteśmy ekipą towarzystwa ubezpieczeniowego; przyjeżdżamy, kiedy
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltrator (drobna, w kurtce z kapturem; ma sprzęt komputerowy) | Rozbroiła napastnika, złamała Xaviera w przesłuchaniu, przeglądała jego telefon |
-| Kate | Ratownik Stanisław Ogonek (w mundurze) | Rozgoniła tłum, prowadziła pytania, rozpoznała „ustawioną” ucieczkę z pożaru |
+| Kate | Ratownik Stanisław Ogonek (w mundurze) | Rozgonił tłum, prowadził pytania, rozpoznał „ustawioną” ucieczkę z pożaru |
 | Luna | Medyczka, z psem wyczuwającym anomalie (roboczo: Fafik) | Stabilizacja Xaviera, przekonała Zawirucha do zamknięcia wejść do tuneli |
 | Finka | Likwidator Szkód (postać męska) | Przejrzał dokumenty ubezpieczeniowe i maile Kseni Radlic, wynegocjował BHP |
 
@@ -80,7 +80,7 @@ Przyjechałyśmy po anonimowym zgłoszeniu: ktoś twierdził, że pomnik Sowińs
 - Gdy jeden z napastników przyłożył Xavierowi pistolet do głowy, Irse go rozbroiła bez krzywdy, wyjęła magazynek i oddała mu pustą broń.
 - Irse przypomniała tłumowi, że samosądy to domena Noktian, nie cywilizowanych ludzi. Łomiarz rzucił łom; prowodyrzy są zastraszeni i nie spróbują ponownie.
 - Pies Luny warczał na coś magicznego w tłumie, ale nie udało się ustalić źródła.
-- Kate, jako ratownik w mundurze, rozgoniła tłum autorytetem. Finka pozbierał podeptaną siatkę Xaviera: duża porcja barowych burgerów z bułą, bez firmowego opakowania.
+- Stanisław, jako ratownik w mundurze, rozgonił tłum autorytetem. Finka pozbierał podeptaną siatkę Xaviera: duża porcja barowych burgerów z bułą, bez firmowego opakowania.
 
 ### 2. Rozbrojenie atakujących
 
@@ -91,7 +91,7 @@ Pula: **Tp Z +4**, czyli Typowy, z Zasobem i 4 uznaniowymi (9 V, 4 X, 4 Vr, 3 Vz
 | 1 | Vr | Irse rozbraja mężczyznę z pistoletem, bez robienia mu krzywdy |
 | 2 | X | Pies Luny warczy, reagując na aurę magiczną w tłumie; ludzie się płoszą, źródła nie widać |
 | 3 | V | Łomiarz rzuca łom; prowodyrzy zastraszeni, nie spróbują ponownie |
-| 4 | Vr | Kate rozgania tłum autorytetem munduru (z nagrania) |
+| 4 | Vr | Stanisław rozgania tłum autorytetem munduru (z nagrania) |
 
 ## Przesłuchanie Xaviera
 
@@ -131,7 +131,7 @@ Pula: **Ex +4Vr +3Vz**, czyli Ekstremalny, z 4 uznaniowymi i 3 złotymi sukcesam
 
 Zawiruch będzie uspokajał ludzi i porządnie zabezpieczy wejścia do tuneli, ale uważa, że ukrywamy coś gorszego, a zabezpieczenie opłaciła nasza firma.
 
-To on wezwał naszą ekipę przez znajomość z Kate. Pragmatyk: Noktianin czy nie, ważne że płaci za stoisko; chce jak najszybciej końca zamieszania.
+To on wezwał naszą ekipę przez znajomość ze Stanisławem. Pragmatyk: Noktianin czy nie, ważne że płaci za stoisko; chce jak najszybciej końca zamieszania.
 
 - Irse przekonała go do uspokajania ludzi, choć nadal podejrzewa, że sytuacja jest znacznie gorsza, niż mówimy.
 - Luna „jak stary do starego” poprosiła, żeby młodzież nie wchodziła do tuneli. Zadziałało jak sito: głupsze dzieci nie wejdą, sprawniejsze mogą się przedostać.
@@ -158,7 +158,7 @@ Nagranie pokazuje, że Wiesława i Ida wyszły z pożaru ubrane i obute, jakby n
 
 **Kamery.** Są cztery, dwie szwankują; ta na pomnik działa dobrze. Pożar wybuchł w nocy dwie doby temu, bez widocznej przyczyny z zewnątrz, przy zgaszonym świetle.
 
-- Kate z doświadczenia ratownika uznała, że ludzie uciekający przed nagłym pożarem tak nie wyglądają. Jedna z nich musiała to przygotować.
+- Stanisław z doświadczenia ratownika uznał, że ludzie uciekający przed nagłym pożarem tak nie wyglądają. Jedna z nich musiała to przygotować.
 - Na jednej klatce Ida dziwnie się świeci, możliwa anomalia.
 - Kamera nie ma zbliżenia, więc twarzy nie da się sprawdzić.
 - Wiesława stała w szoku i patrzyła w ogień. Ida postała z nią kilka minut i odeszła w stronę term, zanim nadbiegli gaszący. Jedna lub dwie osoby z gaszących mogły ją widzieć.
@@ -171,7 +171,7 @@ Pula: **Tr +2Vr**, czyli Trudny, z 2 uznaniowymi (6 V, 8 X, 2 Vr). Prowadziła K
 | --- | --- | --- |
 | 1 | Vr | Kamera na pomnik działa dobrze i ma sensowny obraz |
 | 2 | X | Ida na jednej klatce dziwnie się świeci (anomalia?) |
-| 3 | V | Kate: to bzdura, obie wyszły ubrane, jakby były przygotowane |
+| 3 | V | Stanisław: to bzdura, obie wyszły ubrane, jakby były przygotowane |
 | 4 | X | Kamera nie ma zbliżenia, twarzy nie da się sprawdzić |
 | 5 | V | Matka stoi w szoku, Ida po kilku minutach odchodzi w stronę term (z nagrania) |
 

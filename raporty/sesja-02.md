@@ -8,7 +8,7 @@ Przyjechałyśmy do Szemrot po anonimowym cynku, że pomnik Sowińskiego chodzi 
 
 ## Aktualna sesja w skrócie
 
-Drużyna rozdzieliła się: Irse i Leon odwiedzili Ksenię Radlic w jej centrum operacyjnym, a Kate i Luna z Fafikiem zbadały zgliszcza „Gulaszu” i pomnik. Sesja skończyła się decyzją o zejściu pod ziemię, po nowym streamie Idy.
+Drużyna rozdzieliła się: Irse i Leon odwiedzili Ksenię Radlic w jej centrum operacyjnym, a Stanisław i Luna z Fafikiem zbadali zgliszcza „Gulaszu” i pomnik. Sesja skończyła się decyzją o zejściu pod ziemię, po nowym streamie Idy.
 
 Czego się dowiedziałyśmy:
 
@@ -24,7 +24,7 @@ Czego się dowiedziałyśmy:
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltrator | Wyciągnęła od Kseni chusteczkę i włosy, zdiagnozowała jej wszczepy, wywalczyła u Centrali sprawdzenie korpo |
-| Kate | Ratownik (Stanisław Ogonek) | Udowodniła podpalenie, zeszła do piwnicy, wymyśliła zabudowę pomnika „jak malarze na budowie” |
+| Kate | Ratownik (Stanisław Ogonek) | Udowodnił podpalenie, zszedł do piwnicy, wymyślił zabudowę pomnika „jak malarze na budowie” |
 | Luna | Medyczka, z psem Fafikiem | Prowadziła psa przy drzwiach, w piwnicy i przy pomniku; wyczuła ślad prowadzący od baru do pomnika |
 | Finka | Likwidator Szkód (Leon) | Rozmawiał z Ksenią (i zapytał o epidemię), prześwietlił jej firmę i plany odbudowy, wynegocjował zasoby u Centrali |
 
@@ -63,7 +63,7 @@ Pula: **Tr +4Vr**, czyli Trudny, z 4 uznaniowymi (6 V, 8 X, 4 Vr). W trakcie dos
 
 ## Zgliszcza „Gulaszu u Mamy”
 
-Kate i Luna udowodniły, że bar podpalono celowo, i znalazły pod piwnicą zamurowane zejście w dół.
+Stanisław i Luna udowodnili, że bar podpalono celowo, i znaleźli pod piwnicą zamurowane zejście w dół.
 
 Na pierwszy rzut oka pożar jest zupełnie typowy: zaczął się w kuchni, od butli z gazem (nie od gazociągu). Budynek stał osobno, więc szkody wokół są ograniczone. Fafika najbardziej zainteresowały drzwi: tam było skażenie, w środku już nie.
 
@@ -73,7 +73,7 @@ Na pierwszy rzut oka pożar jest zupełnie typowy: zaczął się w kuchni, od bu
 - W piwnicy przy drzwiach stała druga butla z gazem, ustawiona tak, żeby wybuch zablokował wejście. Ktoś chciał, żeby nikt tam nie wchodził.
 - Fafik sygnalizuje w piwnicy stare skażenie, ale nie umie go namierzyć (jak po zalanej piwnicy).
 - Pod piwnicą jest zejście niżej: zamurowane, częściowo skute. Robotnicy żartowali, że Mama pewnie nigdy tu nie zagląda. Odcięłyśmy ludzi od piwnicy.
-- Teoria robocza Kate: coś wylazło z piwnicy i weszło w pomnik, pomnik zakochał się w Idzie, odwiedzał „Gulasz”, a teraz oboje są w kanałach.
+- Teoria robocza Stanisława: coś wylazło z piwnicy i weszło w pomnik, pomnik zakochał się w Idzie, odwiedzał „Gulasz”, a teraz oboje są w kanałach.
 
 ### 2. Analiza spalonego „Gulaszu” (budynek, pożar)
 
@@ -98,7 +98,7 @@ Pomnik zabudowałyśmy blachą pod pozorem inspekcji i pobrałyśmy idealne pró
 
 Fafik szczeknął, najpierw bał się podejść, potem podszedł: przy pomniku jest coś świeżego. Kikut jest bardzo czysty, to nie robota łomu ani młota. Nikt z nas nie ma czujnika anomalii; od tego jest pies.
 
-- Kate zaproponowała ogrodzenie i zabudowę, żeby wyglądało na zwykłe prace. Irse podsunęła, by oficjalnie było to sprawdzanie innych uszkodzeń.
+- Stanisław zaproponował ogrodzenie i zabudowę, żeby wyglądało na zwykłe prace. Irse podsunęła, by oficjalnie było to sprawdzanie innych uszkodzeń.
 - Na próbce nie ma żadnych śladów narzędzia ani opiłków. Możliwości: laser, cięcie wodą pod wysokim ciśnieniem albo efekt magiczny.
 - Próbki z pomnika i chusteczkę Kseni wysłałyśmy dronem do Centrali. Irse zamówiła pełne badanie, łącznie z nanobotami. Wyniki mają przyjść późnym popołudniem.
 - MG uprzedził: gdyby to były nanoboty, oznacza to natychmiastową kwarantannę i ewakuację, bo nie ma tu Sentisieci.

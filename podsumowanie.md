@@ -94,7 +94,7 @@ Przerywana linia to droga przez targowisko: 5 minut, w tłumie 10. Termy są poz
 | Ida | Córka Wiesławy, streamerka | Przeżyła, ale przechodzi mocną przemianę anomalną i potrzebuje operacji |
 | Wiesława | Właścicielka „Gulaszu”, wydawała posiłki biednym | Współwinna zamurowania; wysadziła dom. Nie rozmawiałyśmy z nią |
 | Xavier | Chłopak Idy, nosił jej jedzenie | W przychodni: przebite płuco, ślad anomalii (s1–s2) |
-| Roman Zawiruch | Zarządca targowiska, znajomy Kate | Zabezpieczał wejścia do tuneli za pieniądze firmy |
+| Roman Zawiruch | Zarządca targowiska, znajomy Stanisława | Zabezpieczał wejścia do tuneli za pieniądze firmy |
 | sierżant Marek Obuch | Miejscowy posterunek | Zamknął sprawę pożaru (instalacja); zawiózł Xaviera do przychodni |
 | Ksenia Radlic | Aurum | Wrogo nastawiona; drużyna ma u niej dług |
 | asystentka Kseni | „Szara mysz”, cicha, ambitna | W holu dawała nam znaki, jakby chciała zdradzić Ksenię |

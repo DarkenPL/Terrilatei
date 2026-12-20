@@ -25,7 +25,7 @@ Czego się dowiedziałyśmy:
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltratorka | Mimo usmażonego łącza wyprowadziła Idę i dzieciaka w bezpieczne miejsce, a potem wjechała pancernym autem w posąg Sowińskiego i odciągnęła go od nich |
-| Kate | Ratownik (Stanisław Ogonek) | Odpaliła czujnik ciepła, autorytetem munduru przejęła rozmowę z ludźmi Kseni i podpytała żołnierza, ewakuowała cywilów, najgłośniejszego wyniosła na plecach |
+| Kate | Ratownik (Stanisław Ogonek) | Odpalił czujnik ciepła, autorytetem munduru przejął rozmowę z ludźmi Kseni i podpytał żołnierza, ewakuował cywilów, najgłośniejszego wyniósł na plecach |
 | Luna | Medyczka, z psem Fafikiem | Badaniem dzieci dodała nam wiarygodności, przez drzwi „zagrała” szefową ściągniętą z urlopu, ustabilizowała i wyciągnęła rannego Mareczka; Fafik odciągnął dzieciaka od Idy |
 | Finka | Likwidator Szkód (Leon) | Podtrzymywał Irse w drodze, wpadł na pomysł, żeby podjechać autem bliżej, ewakuował cywilów |
 
@@ -36,12 +36,12 @@ Przy wyjściu z podziemi czekało na nas dwóch ludzi Kseni, którzy próbowali 
 Droga powrotna była szybsza niż w tamtą stronę, bo przejścia już przecięłyśmy. Irse czuje się jak po ciężkiej imprezie, więc Leon pomaga jej iść, a ona zdaje się na nas. Po drodze leżą dwa niedziałające drony, jeden naziemny, drugi latający, rozbity o ścianę; skromniejsze niż te, które do nas strzelały. Fafik cieszy się, że wychodzimy, jak przed spacerem.
 
 - Zza drzwi na klatkę schodową słychać kłótnię dwóch osób: „pospiesz się z tym spawaniem”, „nie działa to gówno”. Ktoś chce zaspawać wejście, ale elektronika w palniku nie działa.
-- Elektronika szwankuje wszystkim, ale Kate ma sprzęt do skrajnie złych warunków i odpaliła czujnik ciepła. Za drzwiami są na pewno tylko dwie osoby; czy ktoś jest wyżej na klatce, nie wiadomo. Pod ziemią jest około 50 stopni, a źródło ciepła zostało za nami.
+- Elektronika szwankuje wszystkim, ale Stanisław ma sprzęt do skrajnie złych warunków i odpalił czujnik ciepła. Za drzwiami są na pewno tylko dwie osoby; czy ktoś jest wyżej na klatce, nie wiadomo. Pod ziemią jest około 50 stopni, a źródło ciepła zostało za nami.
 - Fafik ogonem wskazuje źródło niepokoju gdzieś za nami, ale teraz bardziej cieszy się z wyjścia niż boi.
-- Kate otworzyła drzwi. Jeden z ludzi stoi z karabinem na pasie jak wartownik, drugi przy palniku z podwójną butlą.
-- Kate zapytała, co się tu dzieje i na jakiej podstawie zamykają wejście, skoro teren nie jest zabezpieczony. Prawie zamknęli ekipę ratunkową pod ziemią.
-- Działają na polecenie Kseni Radlic. Jednego Kate rozpoznała z wizyty w penthousie.
-- Krótkofalówka nie działa, więc zaprowadzą nas do Kseni. Drugi poszedł z nami, a Kate zabrała ich ciężką butlę z osprzętem.
+- Stanisław otworzył drzwi. Jeden z ludzi stoi z karabinem na pasie jak wartownik, drugi przy palniku z podwójną butlą.
+- Stanisław zapytał, co się tu dzieje i na jakiej podstawie zamykają wejście, skoro teren nie jest zabezpieczony. Prawie zamknęli ekipę ratunkową pod ziemią.
+- Działają na polecenie Kseni Radlic. Jednego Stanisław rozpoznał z wizyty w penthousie.
+- Krótkofalówka nie działa, więc zaprowadzą nas do Kseni. Drugi poszedł z nami, a Stanisław zabrał ich ciężką butlę z osprzętem.
 - Na pytanie o radę miasta żołnierz tylko parsknął. MG porównał to do CIA działającego w Kostaryce: robią ukłony, ale lokalne władze mają w nosie.
 - Na schodach stoją nowe skrzynie ze sprzętem, których wcześniej nie było. Drony, które spotkałyśmy na dole, pewnie przyszły z tej dostawy.
 
@@ -51,7 +51,7 @@ Pula: **Tr +2Vr**, czyli Trudny, z 2 uznaniowymi (6 V, 8 X, 2 Vr). Prowadziła K
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |
-| 1 | V | Sprzęt Kate działa mimo zakłóceń i pokazuje źródła ciepła za drzwiami (z nagrania) |
+| 1 | V | Sprzęt Stanisława działa mimo zakłóceń i pokazuje źródła ciepła za drzwiami (z nagrania) |
 | 2 | V | Pewność, że za drzwiami nie ma więcej niż dwie osoby (potwierdził MG) |
 
 ### 2. Podpytanie żołnierza
@@ -72,13 +72,13 @@ Ksenia przeniosła operację do holu term; na nasz widok wpadła we wściekłoś
 
 Hałas na klatce ściągnął trzech uzbrojonych ludzi, którzy podnieśli broń. Przez krótkofalówkę słychać było głos Kseni. Hol term to teraz warsztat: rozłożony sprzęt, naprawa dronów, wszystko w większym rozgardiaszu niż w penthousie.
 
-- Kate zapytała Ksenię, czyja zgoda pozwala jej zamykać drzwi i przeszkadzać w akcji ratunkowej. Ksenia przerwała: „zamknij pysk”, to jej teren, kupiła te termy i może robić, co chce. Kazała rzucić broń i strzeliła ostrzegawczo w sufit.
-- Według MG nikt z jej ludzi nie posunąłby się do takiej eskalacji. To była reakcja Kseni na nas: już nas nie lubi. Kate trzymała na wierzchu spore części dronów, ale Ksenia ich jeszcze nie zauważyła.
+- Stanisław zapytał Ksenię, czyja zgoda pozwala jej zamykać drzwi i przeszkadzać w akcji ratunkowej. Ksenia przerwała: „zamknij pysk”, to jej teren, kupiła te termy i może robić, co chce. Kazała rzucić broń i strzeliła ostrzegawczo w sufit.
+- Według MG nikt z jej ludzi nie posunąłby się do takiej eskalacji. To była reakcja Kseni na nas: już nas nie lubi. Stanisław trzymał na wierzchu spore części dronów, ale Ksenia ich jeszcze nie zauważyła.
 - Irse w zimnej furii chciała doskoczyć do żołnierza z bronią i go rozbroić, ale MG uznał, że w jej stanie i przy ludziach z karabinami byłaby jedną z ostatnich osób, które powinny tego próbować. Zacisnęła tylko dłoń na przedramieniu Leona.
 - Asystentka Kseni, „szara mysz”, dawała nam oczami znaki, jakby chciała wbić Kseni nóż w plecy.
-- Kate próbowała przejąć dowodzenie nad żołnierzami („rzućcie broń, nie chcemy eskalacji”), ale to ludzie Kseni i słuchają jej.
+- Stanisław próbował przejąć dowodzenie nad żołnierzami („rzućcie broń, nie chcemy eskalacji”), ale to ludzie Kseni i słuchają jej.
 - Luna rozbrajała się bardzo powoli, żeby kupić czas „szarej myszy”. MG zaproponował pulę na to, żeby asystentka zaczęła działać, i ostrzegł, że X-y nie będą łagodne. Uznałyśmy, że Ksenia nas nie zabije, bo jesteśmy tu legalnie, a agencja by nas szukała, i nie losowałyśmy.
-- Oddałyśmy sprzęt. Kate zaznaczyła, że jest ubezpieczony.
+- Oddałyśmy sprzęt. Stanisław zaznaczył, że jest ubezpieczony.
 
 ## Pokój odnowy
 
@@ -86,13 +86,13 @@ Zamknięto nas w pokoju odnowy; przez drzwi przekonałyśmy strażników, żeby 
 
 W pokoju są dwa łóżka do masażu, świece i przyciemnione światło. Ktoś z żołnierzy zostawił nam proteinowe batony i kanapkę z automatu. Irse położyła się, żeby dojść do siebie.
 
-- Kate prosiła o kontakt z Terrileteą, a strażnik odpowiedział „siedźcie cicho”. Drugi go upomniał. Zawodowcy by milczeli, więc wiemy, że ktoś po drugiej stronie się przejmuje.
-- Luna zagrała pod publiczkę: zaraz ją zabije szefowa ściągnięta z urlopu, żeby nas szukać. Kate na głos zapytała dzieciaka, czy rodzice wiedzą, gdzie jest.
+- Stanisław prosił o kontakt z Terrileteą, a strażnik odpowiedział „siedźcie cicho”. Drugi go upomniał. Zawodowcy by milczeli, więc wiemy, że ktoś po drugiej stronie się przejmuje.
+- Luna zagrała pod publiczkę: zaraz ją zabije szefowa ściągnięta z urlopu, żeby nas szukać. Stanisław na głos zapytał dzieciaka, czy rodzice wiedzą, gdzie jest.
 - Strażnicy kłócili się szeptem: cała akcja im śmierdzi, a do tego mieli nie gadać z centralą. Nie wiemy, na ile ta operacja jest legalna.
 - Fafik wyczuwa promieniowanie. Wziął dzieciaka za rękę i odprowadził w kąt naprzeciwko Idy, próbował też odciągnąć Irse. Nie warczy ani nie ucieka, więc to nic bardzo silnego: po prostu przestawia stado tak, żeby najsłabsi byli bezpieczniej.
 - MG: Ida nie jest w porządku. Teraz nie jest zagrożeniem, ale jeśli zostaniemy z nią dłużej w jednym pokoju, coś nam się stanie. Luna badała ją sprzętem, który pod ziemią wariował; sprzęt do porządnego badania przyjdzie rano.
 - Dzieciak jest w gorszym stanie emocjonalnym niż Ida, ale godzina z psem powinna pomóc.
-- Kate przekonywała strażników, że mamy pacjentkę w potrzebie i umrze, jeśli szybko nie skontaktujemy się z placówką. Nie chciała mówić o skażeniu, żeby nas nie zamknęli jeszcze szczelniej.
+- Stanisław przekonywał strażników, że mamy pacjentkę w potrzebie i umrze, jeśli szybko nie skontaktujemy się z placówką. Nie chciał mówić o skażeniu, żeby nas nie zamknęli jeszcze szczelniej.
 - Jeden strażnik wyszedł, żeby kogoś zawiadomić, a za drzwiami został co najmniej jeden. MG uprzedził, że najwyżej ktoś do kogoś zadzwoni: oddziału szybkiego reagowania po nas nie wyślą.
 - Po mniej więcej godzinie zrobiło się nam niedobrze. Może od batonów, ale bardziej prawdopodobne, że od Idy. Fafik cały czas jej pilnuje i łypie na nią.
 
@@ -115,7 +115,7 @@ Na termy wszedł posąg Sowińskiego; uratowałyśmy cywilów, rannego żołnier
 
 Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej wyrzutni. Drzwi otworzył przerażony żołnierz Kseni, ten sam strażnik, który wcześniej poszedł kogoś zawiadomić (później Luna nazwała go Mareczkiem); rzucił nam pistolet i kazał uciekać. Wskazał boczne wyjście i został, żeby nas osłaniać. Odebranego sprzętu nie szukamy, resztę wyposażenia mamy w aucie, więc najpierw cywile, potem auto.
 
-- Po drodze chowa się obsługa term, przerażona, bez pojęcia, co się dzieje. Gości już nie ma. MG uprzedził: jeśli zaczniemy ratować ludzi, może być problem. Kate jako ratownik nie przeszła obojętnie. Pistolet od żołnierza dała Irse.
+- Po drodze chowa się obsługa term, przerażona, bez pojęcia, co się dzieje. Gości już nie ma. MG uprzedził: jeśli zaczniemy ratować ludzi, może być problem. Stanisław jako ratownik nie przeszedł obojętnie. Pistolet od żołnierza dał Irse.
 - Żołnierz, który nas osłaniał, został ciężko ranny. Luna wróciła po niego i go ustabilizowała; nazwała go Mareczek, i tak już zostało. Reszta ludzi Kseni się wycofała, więc nie ma osłony ogniowej.
 - MG zaproponował wyjście bez losowania: bierzemy Mareczka i dzieci, a cywilów zostawiamy. Odmówiłyśmy i ratowałyśmy cywilów dalej.
 - Irse wyprowadziła Idę i dzieciaka i zostawiła ich w bezpiecznym miejscu pod opieką rozgarniętego cywila. Początkowo Irse i Finka myślały, że dzieci jest więcej, dlatego Leon, postać Finki, też miał iść, ale zedytowaliśmy fikcję i Leon tam nigdy nie poszedł.
@@ -123,14 +123,14 @@ Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej 
 - Leon wpadł na pomysł, żeby podjechać autem bliżej. MG nazwał to jednym z bardziej błyskotliwych pomysłów sesji. Irse rozważała zastrzyk adrenaliny z auta, ale MG ostrzegł: kilkanaście minut działania, a dłużej to prawie pewna śmierć. Ostatecznie usiadła za kierownicą.
 - Posąg przystanął, spojrzał na budynek, z którego wyszła Luna, wodził wzrokiem za czymś przez ścianę, a potem spojrzał na parking.
 - Irse z auta widziała, że żołnierze wycofali się z holu, a coś rozdarło główne wejście.
-- Kate i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem. Zamknięci byli stawką tylko w pierwszej propozycji MG do ostatniego X (ich śmierć albo Irse). Tej opcji nie wybrałyśmy, a po odejściu posągu nic im już nie groziło i spokojnie ich uratowałyśmy.
+- Stanisław i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem. Zamknięci byli stawką tylko w pierwszej propozycji MG do ostatniego X (ich śmierć albo Irse). Tej opcji nie wybrałyśmy, a po odejściu posągu nic im już nie groziło i spokojnie ich uratowałyśmy.
 - Zrobiło się ciemno, włączyły się reflektory i widać było, jak posąg idzie przez parking w stronę miejsca, gdzie Irse zostawiła Idę i dzieciaka.
 - Irse wjechała w niego pancernym SUV-em i wyskoczyła. Posąg położył się na masce i zgiął całe auto. Irse strzeliła w auto i wybuchło. Posąg wstał, ale odwrócił się i przestał iść: Ida była już za daleko, więc wybrał inny, bliższy cel i zszedł do podziemi.
 - Na miejscu został przebity sufit, zaklejony błoną z brązu.
 
 ### 4. Ucieczka z term
 
-Pula: **Ex Z +2 +2Vr**, czyli Ekstremalny, z Zasobem i 4 uznaniowymi (3 V, 10 X, 4 Vr, 3 Vz, 1 Xz). Jeden MG dał za scenę, w której Kate wynosi na plecach najgłośniejszego cywila; w trakcie doszły 2 Vr za plan z autem i za taranowanie posągu. MG ustalił trzy poziomy sukcesu przy cywilach: łatwo dostępni, prawie wszyscy, nawet niechętni. Ciągnęły: Irse (1, 4, 9, 10), Luna (2), Kate (5, 6, 8), Finka (7); wiersz 3 Luna albo Kate. Wynik: Mareczek, dzieci i większość cywilów uratowani, posąg zszedł pod ziemię, a my mamy dług u Kseni. Konflikt niezakończony.
+Pula: **Ex Z +2 +2Vr**, czyli Ekstremalny, z Zasobem i 4 uznaniowymi (3 V, 10 X, 4 Vr, 3 Vz, 1 Xz). Jeden MG dał za scenę, w której Stanisław wynosi na plecach najgłośniejszego cywila; w trakcie doszły 2 Vr za plan z autem i za taranowanie posągu. MG ustalił trzy poziomy sukcesu przy cywilach: łatwo dostępni, prawie wszyscy, nawet niechętni. Ciągnęły: Irse (1, 4, 9, 10), Luna (2), Kate (5, 6, 8), Finka (7); wiersz 3 Luna albo Kate. Wynik: Mareczek, dzieci i większość cywilów uratowani, posąg zszedł pod ziemię, a my mamy dług u Kseni. Konflikt niezakończony.
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |

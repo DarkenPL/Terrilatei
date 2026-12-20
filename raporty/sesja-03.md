@@ -26,20 +26,20 @@ Czego się dowiedziałyśmy:
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltrator | Namierzyła kryjówkę Idy z archiwum streamu, pobrała próbki krat, przegrzała własne łącze, żeby strącić drony i uratować dzieciaka, wyrwała dysk z drona |
-| Kate | Ratownik (Stanisław Ogonek) | Uspokoiła Tosię i Bartka autorytetem munduru i wysłała ich po puszkę, zastawiła pułapkę na szczura, odciągała uwagę dronów |
+| Kate | Ratownik (Stanisław Ogonek) | Uspokoił Tosię i Bartka autorytetem munduru i wysłał ich po puszkę, zastawił pułapkę na szczura, odciągał uwagę dronów |
 | Luna | Medyczka, z psem Fafikiem | Fafik uspokoił Tosię i wyciągnął śpiwór z kraty; Luna zbadała Idę i jej dłonie |
 | Finka | Likwidator Szkód (Leon) | Po ubraniach ocenił, że nikt nie zaatakował Idy, w czasie ostrzału czyścił dla Irse dane na żywo i tak umożliwił jej hak |
 
 ## Termy
 
-Przed termami Kate uspokoiła Tosię i ochroniarza Bartka; zamiast iść z nami, poszli odzyskać puszkę z podziemi.
+Przed termami Stanisław uspokoił Tosię i ochroniarza Bartka; zamiast iść z nami, poszli odzyskać puszkę z podziemi.
 
 - Na ulicach nie ma zamieszek w ścisłym sensie: młodzież zbiera się w grupki, skanduje, a strażnicy ją rozganiają.
 - Przy wejściu Tosia kłóciła się z Bartkiem, ochroniarzem, który jedną nogą wyszedł już z młodzieży. Była pewna, że Ida jest w środku, i chciała wejść.
 - Bartek mówił wszystkim o „wycieku gazu”. Irse uznała, że to wersja z Centrali, i blefowała, że szukamy właśnie tego.
 - Spięty menedżer w garniturze przekonywał, że jest rezerwacja dla bardzo ważnych gości. Potem ktoś go zawołał i już nie wrócił. Obsługa nie próbowała nas zatrzymywać.
 - Tosia powiedziała nam w zaufaniu: ktoś z młodzieży z „Blaszaka” wyniósł z podziemi metalową puszkę i się nią chwalił. Nie umieją jej otworzyć, więc planują ukraść narzędzia konserwatorowi, który odnawia pomnik.
-- Wszystko było nam nie po drodze, a o sierżancie Obuchu wiemy za mało. Kate zapytała więc Tosię i Bartka, czy dadzą radę odzyskać puszkę sami. Tosia się zgodziła, a Bartek wypiął pierś i poszedł z nią.
+- Wszystko było nam nie po drodze, a o sierżancie Obuchu wiemy za mało. Stanisław zapytał więc Tosię i Bartka, czy dadzą radę odzyskać puszkę sami. Tosia się zgodziła, a Bartek wypiął pierś i poszedł z nią.
 
 ### 1. Dowodzenie młodzieżą
 
@@ -62,7 +62,7 @@ Z archiwum streamu namierzyłyśmy kryjówkę Idy; jej nie było, ale czekała t
 - Na miejscu leżą papierki po jedzeniu, które nosił jej Xavier, ubrania i ukryty śpiwór. To najpewniej główne obozowisko Idy.
 - Gdy Fafik wyciągnął materac, ten zaczepił o coś w załomie. To cienkie, ostre jak żyletki błony z czegoś, co wygląda organicznie, ale jest z brązu. Ułożone jak niedokończona krata, która miała uwięzić materac: jak cela. Pies je obszczekuje.
 - Leon obejrzał ubrania Idy: ślady przedzierania się przez tunele, przetarcia, szczurze bobki, ale żadnych ran ani śladów szponów. Krata tnie materiał od dotknięcia, a na ubraniach nie ma takich cięć.
-- Irse w rękawiczkach antyanomalnych pobrała próbki kraty. Kate zastawiła pułapkę na szczura do badań.
+- Irse w rękawiczkach antyanomalnych pobrała próbki kraty. Stanisław zastawił pułapkę na szczura do badań.
 - Próbki wysłałyśmy od razu, z aktualizacją zamówienia, więc jutrzejszy kontener będzie dostosowany do tego, co tu jest. Dotrze na pewno, nawet gdybyśmy nie przeżyły.
 - Z ubrań Idy Fafik złapał zapach i poprowadził nas do niej. Zobaczyłyśmy ją, jak uciekała, i pobiegłyśmy za nią z krzykiem, że chcemy pomóc.
 
@@ -78,7 +78,7 @@ Pula: **Tr Z +2**, czyli Trudny, z Zasobem i 2 uznaniowymi (6 V, 7 X, 2 Vr, 3 Vz
 | 3 | V | Irse z archiwum streamu namierza kierunek; obozowisko Idy, śpiwór i brązowa krata (z nagrania) |
 | 4 | V | Leon: ubrania Idy bez śladów ran, szponów i cięć, tylko przetarcia (z nagrania) |
 | 5 | Vr | Szczur zostanie złapany (kiedyś, niekoniecznie teraz) |
-| 6 | X | Jeśli na kogoś lub coś wpadniecie, może to być niebezpieczne (Kate próbowała wysłać próbki wcześniej) |
+| 6 | X | Jeśli na kogoś lub coś wpadniecie, może to być niebezpieczne (Stanisław próbował wysłać próbki wcześniej) |
 | 7 | Vz | Próbki wysłane od razu; jutrzejszy kontener dostosowany do tego, co tu jest (z nagrania) |
 | 8 | X | Wpadniecie na coś w drodze do Idy |
 | 9 | Vz | Kontener dotrze na pewno, nawet gdybyśmy nie przeżyły (z nagrania) |
@@ -91,9 +91,9 @@ Uzbrojone drony prawie nas zabiły; Irse strąciła trzy z nich, paląc własne 
 
 - Gdy biegłyśmy za Idą, w ścianę obok nas uderzyły pociski. Rzuciłyśmy się za kubły, gruz i skrzynki. To zła pozycja do walki.
 - Strzelały drony, które ktoś uzbroił. Po ukryciu przestały strzelać, ale krążyły i szukały. Gdyby atak był zaplanowany, już byśmy nie żyły.
-- Irse usiadła po turecku pod ścianą i zaczęła hakować. Kate odciągała uwagę dronów. Leon czyścił dla Irse spływające dane i szukał w nich wzorców.
+- Irse usiadła po turecku pod ścianą i zaczęła hakować. Stanisław odciągał uwagę dronów. Leon czyścił dla Irse spływające dane i szukał w nich wzorców.
 - Zastanawiałyśmy się, czym różnimy się od Idy, do której nie strzelały: jest nas więcej, jesteśmy dorosłe, w mundurach, z bronią i sprzętem. Wniosek: dla automatu wyglądamy groźniej.
-- Plan: wyłączamy sprzęt, żeby zmniejszyć sygnaturę, oprócz Irse i Leona, którzy hakują. Kate zostawia swój włączony i dalej odciąga drony. Finka zaproponowała granat elektromagnetyczny: MG dał za niego sukces przeciw dronom i 5 żetonów chaosu, kosztem usmażenia naszej elektroniki.
+- Plan: wyłączamy sprzęt, żeby zmniejszyć sygnaturę, oprócz Irse i Leona, którzy hakują. Stanisław zostawia swój włączony i dalej odciąga drony. Finka zaproponowała granat elektromagnetyczny: MG dał za niego sukces przeciw dronom i 5 żetonów chaosu, kosztem usmażenia naszej elektroniki.
 - W pobliże trafił dzieciak z młodzieży, około trzynastoletni. MG dał wybór: dzieciak ginie od dronów albo Ida ucieka dalej. Irse zaproponowała trzecią cenę: własny sprzęt.
 - Irse weszła w overdrive systemu i z bzdurnych danych wyciągnęła coś, co miało sens. Trzy drony spadły na pudła obok nas, całe. Irse leci krew z nosa.
 - Dzieciak przeżył. Leży blady i w ciężkim szoku, obok niego trafiła kula. Idzie dalej z nami, ale prawie się nie odzywa.
@@ -124,7 +124,7 @@ Ida zaprowadziła nas do muru pod pomnikiem i „Gulaszem”, za którym ma być
 - Mur jest naruszony, część cegł wyjęta. Na cegłach dużo zaschniętej krwi i naskórka, jakby ktoś rozbierał go gołymi rękami.
 - Ida dotyka ściany. Jej dłonie to blizny na bliznach: stare rany, zrywane i gojone przez lata. Rany są za stare na to, co robi teraz, więc coś się nie zgadza.
 - Za każdym razem, gdy próbuje otworzyć mur, przychodzi Sowiński i ona musi uciekać. Gdy wraca, ubytki są wypełnione: puste w środku, cienkie, ale niezwykle twarde formy w kształcie cegły, z czegoś, co wygląda jak brąz, ale się tak nie zachowuje.
-- Cegły i tynk w tym murze nie pasują do otoczenia: były położone dużo później, w innym czasie. Według map Kate jesteśmy pod pomnikiem i „Gulaszem”.
+- Cegły i tynk w tym murze nie pasują do otoczenia: były położone dużo później, w innym czasie. Według map Stanisława jesteśmy pod pomnikiem i „Gulaszem”.
 - Ida: za tą ścianą jest dowód, że kłamie matka, kłamie Aurum, kłamią wszyscy.
 - Fafik szczekał i warczał na mur, jakby coś usłyszał, a potem zaskomlał i uciekł. My nic nie słyszałyśmy, sprzęt niczego nie wykrył. Znalazłyśmy go kawałek dalej, skamlącego pod pudłem. Nigdy tak się nie zachował, nawet pod ostrzałem.
 
