@@ -109,7 +109,7 @@ Przerywana linia to droga przez targowisko: 5 minut, w tłumie 10. Termy są poz
 | Graczka | Postać | Stan na koniec sesji 4 |
 | --- | --- | --- |
 | Irse | Infiltratorka | Przezskórne łącze przypalone, leczenie potrwa kilka dni. Wjechała autem w posąg i przeżyła. |
-| Kate | Ratownik (Kiki) | Bez strat. |
+| Kate | Ratownik (Stanisław Ogonek) | Bez strat. |
 | Luna | Medyczka, z psem Fafikiem | Bez strat; Fafik po przejściach. |
 | Finka | Likwidator Szkód (Leon) | Bez strat. |
 

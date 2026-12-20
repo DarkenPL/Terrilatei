@@ -24,7 +24,7 @@ Czego się dowiedziałyśmy:
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltrator | Wyciągnęła od Kseni chusteczkę i włosy, zdiagnozowała jej wszczepy, wywalczyła u Centrali sprawdzenie korpo |
-| Kate | Ratownik (Kiki) | Udowodniła podpalenie, zeszła do piwnicy, wymyśliła zabudowę pomnika „jak malarze na budowie” |
+| Kate | Ratownik (Stanisław Ogonek) | Udowodniła podpalenie, zeszła do piwnicy, wymyśliła zabudowę pomnika „jak malarze na budowie” |
 | Luna | Medyczka, z psem Fafikiem | Prowadziła psa przy drzwiach, w piwnicy i przy pomniku; wyczuła ślad prowadzący od baru do pomnika |
 | Finka | Likwidator Szkód (Leon) | Rozmawiał z Ksenią (i zapytał o epidemię), prześwietlił jej firmę i plany odbudowy, wynegocjował zasoby u Centrali |
 
@@ -198,6 +198,6 @@ MG wyjaśnił, że naszym najważniejszym zadaniem jest sprawdzić i zabezpieczy
 
 Organizacyjne:
 
-- Postacie mają imiona: Leon (Finka), Kiki (Kate).
+- Postacie mają imiona: Leon (Finka), Stanisław Ogonek (Kate).
 - Żetony wpisujemy na bieżąco w aplikacji. Opisy, których nie było w aplikacji, odtworzyłam z nagrania; takie wiersze mają dopisek „(z nagrania)”.
 - Żeby skończyć sprawę na następnej sesji, potrzebujemy ok. 4 godzin. Przy 2 godzinach się nie uda.

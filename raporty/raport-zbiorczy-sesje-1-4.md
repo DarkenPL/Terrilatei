@@ -21,7 +21,7 @@ Uwaga o nazwach: na sesjach mówiłyśmy o ludziach Kseni „Aurum” albo „ko
 | Graczka | Postać | Najważniejsze w całej przygodzie |
 | --- | --- | --- |
 | Irse | Infiltratorka | Rozbroiła napastnika pod pomnikiem i złamała Xaviera (s1), zeskanowała wszczepy Kseni (s2), spaliła własne łącze, żeby strącić drony i uratować dzieciaka (s3), wjechała autem w posąg (s4) |
-| Kate | Ratownik (Kiki) | Rozgoniła tłum i rozpoznała „ustawioną” ucieczkę z pożaru (s1), udowodniła podpalenie i zabudowała pomnik (s2), wysłała Tosię i Bartka po puszkę (s3), ewakuowała cywilów z term (s4) |
+| Kate | Ratownik (Stanisław Ogonek) | Rozgoniła tłum i rozpoznała „ustawioną” ucieczkę z pożaru (s1), udowodniła podpalenie i zabudowała pomnik (s2), wysłała Tosię i Bartka po puszkę (s3), ewakuowała cywilów z term (s4) |
 | Luna | Medyczka, z psem Fafikiem | Ustabilizowała Xaviera (s1), z Fafikiem wyczuła ślad od baru do pomnika (s2), zbadała Idę i jej dłonie (s3), uratowała Mareczka (s4) |
 | Finka | Likwidator Szkód (Leon) | Przejrzał dokumenty i wynegocjował BHP (s1), prześwietlił operację Kseni i zdobył zasoby u Centrali (s2), czyścił dane dla haka Irse (s3), wymyślił podjazd autem (s4) |
 

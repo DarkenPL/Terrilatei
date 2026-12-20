@@ -21,7 +21,7 @@ Oficjalnie jesteśmy ekipą towarzystwa ubezpieczeniowego; przyjeżdżamy, kiedy
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltrator (drobna, w kurtce z kapturem; ma sprzęt komputerowy) | Rozbroiła napastnika, złamała Xaviera w przesłuchaniu, przeglądała jego telefon |
-| Kate | Ratownik (w mundurze) | Rozgoniła tłum, prowadziła pytania, rozpoznała „ustawioną” ucieczkę z pożaru |
+| Kate | Ratownik Stanisław Ogonek (w mundurze) | Rozgoniła tłum, prowadziła pytania, rozpoznała „ustawioną” ucieczkę z pożaru |
 | Luna | Medyczka, z psem wyczuwającym anomalie (roboczo: Fafik) | Stabilizacja Xaviera, przekonała Zawirucha do zamknięcia wejść do tuneli |
 | Finka | Likwidator Szkód (postać męska) | Przejrzał dokumenty ubezpieczeniowe i maile Kseni Radlic, wynegocjował BHP |
 

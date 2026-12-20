@@ -26,7 +26,7 @@ Czego się dowiedziałyśmy:
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltrator | Namierzyła kryjówkę Idy z archiwum streamu, pobrała próbki krat, przegrzała własne łącze, żeby strącić drony i uratować dzieciaka, wyrwała dysk z drona |
-| Kate | Ratownik (Kiki) | Uspokoiła Tosię i Bartka autorytetem munduru i wysłała ich po puszkę, zastawiła pułapkę na szczura, odciągała uwagę dronów |
+| Kate | Ratownik (Stanisław Ogonek) | Uspokoiła Tosię i Bartka autorytetem munduru i wysłała ich po puszkę, zastawiła pułapkę na szczura, odciągała uwagę dronów |
 | Luna | Medyczka, z psem Fafikiem | Fafik uspokoił Tosię i wyciągnął śpiwór z kraty; Luna zbadała Idę i jej dłonie |
 | Finka | Likwidator Szkód (Leon) | Po ubraniach ocenił, że nikt nie zaatakował Idy, w czasie ostrzału czyścił dla Irse dane na żywo i tak umożliwił jej hak |
 

@@ -25,7 +25,7 @@ Czego się dowiedziałyśmy:
 | Graczka | Postać | Co wniosła w tej sesji |
 | --- | --- | --- |
 | Irse | Infiltratorka | Mimo usmażonego łącza wyprowadziła Idę i dzieciaka w bezpieczne miejsce, a potem wjechała pancernym autem w posąg Sowińskiego i odciągnęła go od nich |
-| Kate | Ratownik (Kiki) | Odpaliła czujnik ciepła, autorytetem munduru przejęła rozmowę z ludźmi Kseni i podpytała żołnierza, ewakuowała cywilów, najgłośniejszego wyniosła na plecach |
+| Kate | Ratownik (Stanisław Ogonek) | Odpaliła czujnik ciepła, autorytetem munduru przejęła rozmowę z ludźmi Kseni i podpytała żołnierza, ewakuowała cywilów, najgłośniejszego wyniosła na plecach |
 | Luna | Medyczka, z psem Fafikiem | Badaniem dzieci dodała nam wiarygodności, przez drzwi „zagrała” szefową ściągniętą z urlopu, ustabilizowała i wyciągnęła rannego Mareczka; Fafik odciągnął dzieciaka od Idy |
 | Finka | Likwidator Szkód (Leon) | Podtrzymywał Irse w drodze, wpadł na pomysł, żeby podjechać autem bliżej, ewakuował cywilów |
 

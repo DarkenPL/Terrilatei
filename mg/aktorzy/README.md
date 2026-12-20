@@ -32,7 +32,7 @@ Gdzie która postać Zespołu była „najlepsza” wobec tych Aktorów:
 
 | Postać | Nisza wobec Aktorów |
 | --- | --- |
-| Kate (Ratownik) | Autorytet munduru wobec Tosi i Bartka; mapy podziemi; ściąga na siebie drony |
+| Kate (Ratownik, Stanisław Ogonek) | Autorytet munduru wobec Tosi i Bartka; mapy podziemi; ściąga na siebie drony |
 | Irse (Infiltrator) | Archiwum streamu Idy; hakowanie dronów (do odzyskania sprzętu wyłączona) |
 | Luna (Medyczka) + Fafik | Trop Idy, badanie Idy i jej dłoni; Fafik jako jedyny „słyszy” Sowińskiego |
 | Leon (Likwidator Szkód) | Wzorce w danych dronów; czytanie śladów na rzeczach Idy |
