@@ -34,7 +34,7 @@ Gdzie która postać Zespołu była „najlepsza” wobec tych Aktorów:
 | --- | --- |
 | Kate (Ratownik, Stanisław Ogonek) | Autorytet munduru wobec Tosi i Bartka; mapy podziemi; ściąga na siebie drony |
 | Irse (Infiltrator) | Archiwum streamu Idy; hakowanie dronów (do odzyskania sprzętu wyłączona) |
-| Luna (Medyczka) + Fafik | Trop Idy, badanie Idy i jej dłoni; Fafik jako jedyny „słyszy” Sowińskiego |
+| Luna (Medyczka, Aniela) + Fafik | Trop Idy, badanie Idy i jej dłoni; Fafik jako jedyny „słyszy” Sowińskiego |
 | Leon (Likwidator Szkód) | Wzorce w danych dronów; czytanie śladów na rzeczach Idy |
 
 Na kolejnej sesji Irse nie ma sprzętu, więc jej nisza przesuwa się na wiedzę (dysk z drona po naprawie, analiza bez wszczepu).
