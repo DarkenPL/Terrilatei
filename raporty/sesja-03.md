@@ -27,7 +27,7 @@ Czego się dowiedziałyśmy:
 | --- | --- | --- |
 | Irse | Infiltrator | Namierzyła kryjówkę Idy z archiwum streamu, pobrała próbki krat, przegrzała własne łącze, żeby strącić drony i uratować dzieciaka, wyrwała dysk z drona |
 | Kate | Ratownik (Stanisław Ogonek) | Uspokoił Tosię i Bartka autorytetem munduru i wysłał ich po puszkę, zastawił pułapkę na szczura, odciągał uwagę dronów |
-| Luna | Medyczka, z psem Fafikiem | Fafik uspokoił Tosię i wyciągnął śpiwór z kraty; Luna zbadała Idę i jej dłonie |
+| Luna | Medyczka (Aniela), z psem Fafikiem | Fafik uspokoił Tosię i wyciągnął śpiwór z kraty; Aniela zbadała Idę i jej dłonie |
 | Finka | Likwidator Szkód (Leon) | Po ubraniach ocenił, że nikt nie zaatakował Idy, w czasie ostrzału czyścił dla Irse dane na żywo i tak umożliwił jej hak |
 
 ## Termy
@@ -117,7 +117,7 @@ Pula: **Tr −X +5Oo +2Vr +3Vz +Xz**, czyli Trudny, z Zasobem, 2 uznaniowymi, 5 
 
 Ida zaprowadziła nas do muru pod pomnikiem i „Gulaszem”, za którym ma być dowód, że jej matka zamurowała ludzi.
 
-- Ida jest obtarta, ale nienaturalnie spokojna, i patrzy na nas rozumnie. Luna nie widzi po źrenicach śladów środków. Nikt tak się nie zachowuje po takim ostrzale.
+- Ida jest obtarta, ale nienaturalnie spokojna, i patrzy na nas rozumnie. Aniela nie widzi po źrenicach śladów środków. Nikt tak się nie zachowuje po takim ostrzale.
 - Na powitanie: dobrze, że nic się nam nie stało. Do niej drony nie strzelały, więc musiałyśmy je czymś sprowokować; są tu od niedawna.
 - Pytana, co tu robi: szuka prawdy, którą matka ukrywa. Wiesława zamurowała ludzi, a teraz wydaje zupy, żeby to odkupić. Tylko przy tym temacie spokój Idy pęka.
 - Nie zabrałyśmy jej siłą, poszłyśmy z nią. Droga trwała około godziny. Ida przechodziła szczelinami, my przebijałyśmy się łomem i palnikiem przez przejścia zalane cienkim, bardzo twardym „brązem”. Ida mówi: brąz, wszędzie brąz. W drodze Irse i Leon przeglądali dane z ostrzału i w końcu złożyli je w całość: drony są automatyczne, w strefie zakłóceń straciły łączność z operatorem, a ich AI uznało czwórkę dorosłych ze sprzętem za zagrożenie. Samotna Ida nie pasowała do tego wzorca.

@@ -8,7 +8,7 @@ Zeszłyśmy pod termy, znalazłyśmy obozowisko Idy i przeżyłyśmy ostrzał au
 
 ## Aktualna sesja w skrócie
 
-Wróciłyśmy z Idą i dzieciakiem pod termy i wpadłyśmy prosto na ludzi Kseni Radlic, którzy właśnie zaspawywali wejście. Ksenia nas rozbroiła i zamknęła, a potem na termy wszedł posąg Sowińskiego. Ewakuowałyśmy cywilów, Luna uratowała jednego z żołnierzy Kseni, a Irse wjechała pancernym autem w posąg i odciągnęła go od dzieci. Na tej sesji zamknęłyśmy sprawę Szemrot.
+Wróciłyśmy z Idą i dzieciakiem pod termy i wpadłyśmy prosto na ludzi Kseni Radlic, którzy właśnie zaspawywali wejście. Ksenia nas rozbroiła i zamknęła, a potem na termy wszedł posąg Sowińskiego. Ewakuowałyśmy cywilów, Aniela uratowała jednego z żołnierzy Kseni, a Irse wjechała pancernym autem w posąg i odciągnęła go od dzieci. Na tej sesji zamknęłyśmy sprawę Szemrot.
 
 Czego się dowiedziałyśmy:
 
@@ -26,7 +26,7 @@ Czego się dowiedziałyśmy:
 | --- | --- | --- |
 | Irse | Infiltratorka | Mimo usmażonego łącza wyprowadziła Idę i dzieciaka w bezpieczne miejsce, a potem wjechała pancernym autem w posąg Sowińskiego i odciągnęła go od nich |
 | Kate | Ratownik (Stanisław Ogonek) | Odpalił czujnik ciepła, autorytetem munduru przejął rozmowę z ludźmi Kseni i podpytał żołnierza, ewakuował cywilów, najgłośniejszego wyniósł na plecach |
-| Luna | Medyczka, z psem Fafikiem | Badaniem dzieci dodała nam wiarygodności, przez drzwi „zagrała” szefową ściągniętą z urlopu, ustabilizowała i wyciągnęła rannego Mareczka; Fafik odciągnął dzieciaka od Idy |
+| Luna | Medyczka (Aniela), z psem Fafikiem | Badaniem dzieci dodała nam wiarygodności, przez drzwi „zagrała” szefową ściągniętą z urlopu, ustabilizowała i wyciągnęła rannego Mareczka; Fafik odciągnął dzieciaka od Idy |
 | Finka | Likwidator Szkód (Leon) | Podtrzymywał Irse w drodze, wpadł na pomysł, żeby podjechać autem bliżej, ewakuował cywilów |
 
 ## Powrót pod termy
@@ -56,7 +56,7 @@ Pula: **Tr +2Vr**, czyli Trudny, z 2 uznaniowymi (6 V, 8 X, 2 Vr). Prowadziła K
 
 ### 2. Podpytanie żołnierza
 
-Pula: **Tr +3Vr**, czyli Trudny, z 3 uznaniowymi (6 V, 8 X, 3 Vr). MG dorzucił żeton, bo idziemy z dziećmi i wyglądamy na legalną akcję ratunkową; Luna już po losowaniu dodała wiarygodności, badając przy postoju Idę i dzieciaka, i MG zaliczył to wstecz. Prowadziła Kate. Wynik: żołnierz się wygadał.
+Pula: **Tr +3Vr**, czyli Trudny, z 3 uznaniowymi (6 V, 8 X, 3 Vr). MG dorzucił żeton, bo idziemy z dziećmi i wyglądamy na legalną akcję ratunkową; Aniela już po losowaniu dodała wiarygodności, badając przy postoju Idę i dzieciaka, i MG zaliczył to wstecz. Prowadziła Kate. Wynik: żołnierz się wygadał.
 
 | # | Żeton | Co się stało |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Pula: **Tr +3Vr**, czyli Trudny, z 3 uznaniowymi (6 V, 8 X, 3 Vr). MG dorzucił 
 
 Zapytany, na czym Ksenia widzi tu kasę, żołnierz zasugerował coś osobistego.
 
-Przy postoju Luna zbadała Idę i dzieciaka. Ida wygląda jak okaz zdrowia, co jest bardzo podejrzane. Dzieciak wygląda gorzej, niż się czuje: ma głównie otarcia.
+Przy postoju Aniela zbadała Idę i dzieciaka. Ida wygląda jak okaz zdrowia, co jest bardzo podejrzane. Dzieciak wygląda gorzej, niż się czuje: ma głównie otarcia.
 
 ## Ksenia w holu term
 
@@ -77,7 +77,7 @@ Hałas na klatce ściągnął trzech uzbrojonych ludzi, którzy podnieśli broń
 - Irse w zimnej furii chciała doskoczyć do żołnierza z bronią i go rozbroić, ale MG uznał, że w jej stanie i przy ludziach z karabinami byłaby jedną z ostatnich osób, które powinny tego próbować. Zacisnęła tylko dłoń na przedramieniu Leona.
 - Asystentka Kseni, „szara mysz”, dawała nam oczami znaki, jakby chciała wbić Kseni nóż w plecy.
 - Stanisław próbował przejąć dowodzenie nad żołnierzami („rzućcie broń, nie chcemy eskalacji”), ale to ludzie Kseni i słuchają jej.
-- Luna rozbrajała się bardzo powoli, żeby kupić czas „szarej myszy”. MG zaproponował pulę na to, żeby asystentka zaczęła działać, i ostrzegł, że X-y nie będą łagodne. Uznałyśmy, że Ksenia nas nie zabije, bo jesteśmy tu legalnie, a agencja by nas szukała, i nie losowałyśmy.
+- Aniela rozbrajała się bardzo powoli, żeby kupić czas „szarej myszy”. MG zaproponował pulę na to, żeby asystentka zaczęła działać, i ostrzegł, że X-y nie będą łagodne. Uznałyśmy, że Ksenia nas nie zabije, bo jesteśmy tu legalnie, a agencja by nas szukała, i nie losowałyśmy.
 - Oddałyśmy sprzęt. Stanisław zaznaczył, że jest ubezpieczony.
 
 ## Pokój odnowy
@@ -87,10 +87,10 @@ Zamknięto nas w pokoju odnowy; przez drzwi przekonałyśmy strażników, żeby 
 W pokoju są dwa łóżka do masażu, świece i przyciemnione światło. Ktoś z żołnierzy zostawił nam proteinowe batony i kanapkę z automatu. Irse położyła się, żeby dojść do siebie.
 
 - Stanisław prosił o kontakt z Terrileteą, a strażnik odpowiedział „siedźcie cicho”. Drugi go upomniał. Zawodowcy by milczeli, więc wiemy, że ktoś po drugiej stronie się przejmuje.
-- Luna zagrała pod publiczkę: zaraz ją zabije szefowa ściągnięta z urlopu, żeby nas szukać. Stanisław na głos zapytał dzieciaka, czy rodzice wiedzą, gdzie jest.
+- Aniela zagrała pod publiczkę: zaraz ją zabije szefowa ściągnięta z urlopu, żeby nas szukać. Stanisław na głos zapytał dzieciaka, czy rodzice wiedzą, gdzie jest.
 - Strażnicy kłócili się szeptem: cała akcja im śmierdzi, a do tego mieli nie gadać z centralą. Nie wiemy, na ile ta operacja jest legalna.
 - Fafik wyczuwa promieniowanie. Wziął dzieciaka za rękę i odprowadził w kąt naprzeciwko Idy, próbował też odciągnąć Irse. Nie warczy ani nie ucieka, więc to nic bardzo silnego: po prostu przestawia stado tak, żeby najsłabsi byli bezpieczniej.
-- MG: Ida nie jest w porządku. Teraz nie jest zagrożeniem, ale jeśli zostaniemy z nią dłużej w jednym pokoju, coś nam się stanie. Luna badała ją sprzętem, który pod ziemią wariował; sprzęt do porządnego badania przyjdzie rano.
+- MG: Ida nie jest w porządku. Teraz nie jest zagrożeniem, ale jeśli zostaniemy z nią dłużej w jednym pokoju, coś nam się stanie. Aniela badała ją sprzętem, który pod ziemią wariował; sprzęt do porządnego badania przyjdzie rano.
 - Dzieciak jest w gorszym stanie emocjonalnym niż Ida, ale godzina z psem powinna pomóc.
 - Stanisław przekonywał strażników, że mamy pacjentkę w potrzebie i umrze, jeśli szybko nie skontaktujemy się z placówką. Nie chciał mówić o skażeniu, żeby nas nie zamknęli jeszcze szczelniej.
 - Jeden strażnik wyszedł, żeby kogoś zawiadomić, a za drzwiami został co najmniej jeden. MG uprzedził, że najwyżej ktoś do kogoś zadzwoni: oddziału szybkiego reagowania po nas nie wyślą.
@@ -103,7 +103,7 @@ Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr
 | # | Żeton | Co się stało |
 | --- | --- | --- |
 | 1 | Vr | Ktoś za drzwiami odpowiada; mamy kontakt (z nagrania) |
-| — | +Vr | Za scenkę Luny z szefową ściągniętą z urlopu |
+| — | +Vr | Za scenkę Anieli z szefową ściągniętą z urlopu |
 | 2 | V | Strażnicy kłócą się o legalność akcji i wypuszczą info o nas dalej (z nagrania) |
 | — | +Vr, +2 Vp, +5 Om | Za przekonywanie, że mamy pacjentkę; Om to sukces z ceną przy Idzie |
 | 3 | Vp | Strażnik się przejmuje, wychodzi zawiadomić kogoś od nas; za drzwiami zostaje co najmniej jeden (z nagrania) |
@@ -113,15 +113,15 @@ Pula: **Ex Z +3**, czyli Ekstremalny, z Zasobem i 3 uznaniowymi (3 V, 10 X, 3 Vr
 
 Na termy wszedł posąg Sowińskiego; uratowałyśmy cywilów, rannego żołnierza i dzieci, ale straciłyśmy auto i sprzęt.
 
-Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej wyrzutni. Drzwi otworzył przerażony żołnierz Kseni, ten sam strażnik, który wcześniej poszedł kogoś zawiadomić (później Luna nazwała go Mareczkiem); rzucił nam pistolet i kazał uciekać. Wskazał boczne wyjście i został, żeby nas osłaniać. Odebranego sprzętu nie szukamy, resztę wyposażenia mamy w aucie, więc najpierw cywile, potem auto.
+Usłyszałyśmy serie z trzech karabinów i bardzo duży wybuch, jak z ręcznej wyrzutni. Drzwi otworzył przerażony żołnierz Kseni, ten sam strażnik, który wcześniej poszedł kogoś zawiadomić (później Aniela nazwała go Mareczkiem); rzucił nam pistolet i kazał uciekać. Wskazał boczne wyjście i został, żeby nas osłaniać. Odebranego sprzętu nie szukamy, resztę wyposażenia mamy w aucie, więc najpierw cywile, potem auto.
 
 - Po drodze chowa się obsługa term, przerażona, bez pojęcia, co się dzieje. Gości już nie ma. MG uprzedził: jeśli zaczniemy ratować ludzi, może być problem. Stanisław jako ratownik nie przeszedł obojętnie. Pistolet od żołnierza dał Irse.
-- Żołnierz, który nas osłaniał, został ciężko ranny. Luna wróciła po niego i go ustabilizowała; nazwała go Mareczek, i tak już zostało. Reszta ludzi Kseni się wycofała, więc nie ma osłony ogniowej.
+- Żołnierz, który nas osłaniał, został ciężko ranny. Aniela wróciła po niego i go ustabilizowała; nazwała go Mareczek, i tak już zostało. Reszta ludzi Kseni się wycofała, więc nie ma osłony ogniowej.
 - MG zaproponował wyjście bez losowania: bierzemy Mareczka i dzieci, a cywilów zostawiamy. Odmówiłyśmy i ratowałyśmy cywilów dalej.
 - Irse wyprowadziła Idę i dzieciaka i zostawiła ich w bezpiecznym miejscu pod opieką rozgarniętego cywila. Początkowo Irse i Finka myślały, że dzieci jest więcej, dlatego Leon, postać Finki, też miał iść, ale zedytowaliśmy fikcję i Leon tam nigdy nie poszedł.
-- Coś zawaliło się między Luną z Mareczkiem a resztą. Luna z bliska zobaczyła Sowińskiego: posąg rozdziera sufit głową, chodzi czasem na trzech kończynach, bo nie ma dłoni aż do przedramienia. Kiedy ktoś do niego strzela, tylko celuje kończyną i ten człowiek pada. Przy zmianie kąta widać migające, bardzo cienkie nici jak igły.
+- Coś zawaliło się między Anielą z Mareczkiem a resztą. Aniela z bliska zobaczyła Sowińskiego: posąg rozdziera sufit głową, chodzi czasem na trzech kończynach, bo nie ma dłoni aż do przedramienia. Kiedy ktoś do niego strzela, tylko celuje kończyną i ten człowiek pada. Przy zmianie kąta widać migające, bardzo cienkie nici jak igły.
 - Leon wpadł na pomysł, żeby podjechać autem bliżej. MG nazwał to jednym z bardziej błyskotliwych pomysłów sesji. Irse rozważała zastrzyk adrenaliny z auta, ale MG ostrzegł: kilkanaście minut działania, a dłużej to prawie pewna śmierć. Ostatecznie usiadła za kierownicą.
-- Posąg przystanął, spojrzał na budynek, z którego wyszła Luna, wodził wzrokiem za czymś przez ścianę, a potem spojrzał na parking.
+- Posąg przystanął, spojrzał na budynek, z którego wyszła Aniela, wodził wzrokiem za czymś przez ścianę, a potem spojrzał na parking.
 - Irse z auta widziała, że żołnierze wycofali się z holu, a coś rozdarło główne wejście.
 - Stanisław i Leon zbierali cywilów. Części ludzi nie dało się dosięgnąć, bo byli zamknięci gdzieś pod kluczem. Zamknięci byli stawką tylko w pierwszej propozycji MG do ostatniego X (ich śmierć albo Irse). Tej opcji nie wybrałyśmy, a po odejściu posągu nic im już nie groziło i spokojnie ich uratowałyśmy.
 - Zrobiło się ciemno, włączyły się reflektory i widać było, jak posąg idzie przez parking w stronę miejsca, gdzie Irse zostawiła Idę i dzieciaka.
@@ -135,10 +135,10 @@ Pula: **Ex Z +2 +2Vr**, czyli Ekstremalny, z Zasobem i 4 uznaniowymi (3 V, 10 X,
 | # | Żeton | Co się stało |
 | --- | --- | --- |
 | 1 | X | Żołnierz po naszej stronie jest ciężko ranny i bez pomocy umrze |
-| 2 | Vz | Luna wyciąga i stabilizuje żołnierza |
+| 2 | Vz | Aniela wyciąga i stabilizuje żołnierza |
 | 3 | X | Ludzie Kseni się wycofują; nie ma już osłony ogniowej |
 | 4 | Vr | Irse z Idą i dzieciakiem przy aucie |
-| 5 | Xz | Luna zostaje odcięta z żołnierzem (ma na imię Mareczek); posąg patrzy za czymś z tyłu |
+| 5 | Xz | Aniela zostaje odcięta z żołnierzem (ma na imię Mareczek); posąg patrzy za czymś z tyłu |
 | — | +Vr | Za pomysł, żeby podjechać autem bliżej |
 | 6 | X | Posąg rusza w stronę parkingu (z nagrania) |
 | 7 | V | Ratujemy większość cywilów, oprócz zamkniętych gdzieś pod kluczem |
@@ -158,7 +158,7 @@ Zginęło dużo żołnierzy Kseni. Według MG to cud, że praktycznie nikt poza 
 - Tosia i Bartek nie odzyskali puszki, ale powstrzymali młodzież przed okradzeniem konserwatora pomnika i zejściem do podziemi.
 - Mareczek żyje, w ciężkim stanie.
 - Przyjechały ciężarówki ze sprzętem. Przebadałyśmy masę ludzi i potwierdziło się to, co ustaliłyśmy.
-- Ida w końcu zasnęła, pewnie po środkach nasennych od Luny. Przechodzi mocną przemianę anomalną i potrzebuje operacji, ale przeżyje.
+- Ida w końcu zasnęła, pewnie po środkach nasennych od Anieli. Przechodzi mocną przemianę anomalną i potrzebuje operacji, ale przeżyje.
 - Ida trochę nas napromieniowała, ale nic poważnego.
 - Po wybuchach przyjechała jeszcze inna ekipa, a na briefing przyleciała szefowa. Była wściekła, że narobiłyśmy problemów.
 - Ksenia oskarżyła nas o zniszczenie jej mienia, najpewniej jej dronów, i dowody wskazują na nas. Szefowa sama ma przez to kłopoty, bo na naszą akcję zezwoliła, więc z jej polecenia musimy coś dla Kseni zrobić; w tej sytuacji to łaskawe rozwiązanie. Ponieważ praktycznie nikt poza ludźmi Kseni nie zginął, PR-owo wyszło dobrze.

@@ -8,7 +8,7 @@ Przyjechałyśmy do Szemrot po anonimowym cynku, że pomnik Sowińskiego chodzi 
 
 ## Aktualna sesja w skrócie
 
-Drużyna rozdzieliła się: Irse i Leon odwiedzili Ksenię Radlic w jej centrum operacyjnym, a Stanisław i Luna z Fafikiem zbadali zgliszcza „Gulaszu” i pomnik. Sesja skończyła się decyzją o zejściu pod ziemię, po nowym streamie Idy.
+Drużyna rozdzieliła się: Irse i Leon odwiedzili Ksenię Radlic w jej centrum operacyjnym, a Stanisław i Aniela z Fafikiem zbadali zgliszcza „Gulaszu” i pomnik. Sesja skończyła się decyzją o zejściu pod ziemię, po nowym streamie Idy.
 
 Czego się dowiedziałyśmy:
 
@@ -25,7 +25,7 @@ Czego się dowiedziałyśmy:
 | --- | --- | --- |
 | Irse | Infiltrator | Wyciągnęła od Kseni chusteczkę i włosy, zdiagnozowała jej wszczepy, wywalczyła u Centrali sprawdzenie korpo |
 | Kate | Ratownik (Stanisław Ogonek) | Udowodnił podpalenie, zszedł do piwnicy, wymyślił zabudowę pomnika „jak malarze na budowie” |
-| Luna | Medyczka, z psem Fafikiem | Prowadziła psa przy drzwiach, w piwnicy i przy pomniku; wyczuła ślad prowadzący od baru do pomnika |
+| Luna | Medyczka (Aniela), z psem Fafikiem | Prowadziła psa przy drzwiach, w piwnicy i przy pomniku; wyczuła ślad prowadzący od baru do pomnika |
 | Finka | Likwidator Szkód (Leon) | Rozmawiał z Ksenią (i zapytał o epidemię), prześwietlił jej firmę i plany odbudowy, wynegocjował zasoby u Centrali |
 
 ## Xavier jedzie do przychodni
@@ -63,7 +63,7 @@ Pula: **Tr +4Vr**, czyli Trudny, z 4 uznaniowymi (6 V, 8 X, 4 Vr). W trakcie dos
 
 ## Zgliszcza „Gulaszu u Mamy”
 
-Stanisław i Luna udowodnili, że bar podpalono celowo, i znaleźli pod piwnicą zamurowane zejście w dół.
+Stanisław i Aniela udowodnili, że bar podpalono celowo, i znaleźli pod piwnicą zamurowane zejście w dół.
 
 Na pierwszy rzut oka pożar jest zupełnie typowy: zaczął się w kuchni, od butli z gazem (nie od gazociągu). Budynek stał osobno, więc szkody wokół są ograniczone. Fafika najbardziej zainteresowały drzwi: tam było skażenie, w środku już nie.
 

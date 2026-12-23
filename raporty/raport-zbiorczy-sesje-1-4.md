@@ -22,7 +22,7 @@ Uwaga o nazwach: na sesjach mówiłyśmy o ludziach Kseni „Aurum” albo „ko
 | --- | --- | --- |
 | Irse | Infiltratorka | Rozbroiła napastnika pod pomnikiem i złamała Xaviera (s1), zeskanowała wszczepy Kseni (s2), spaliła własne łącze, żeby strącić drony i uratować dzieciaka (s3), wjechała autem w posąg (s4) |
 | Kate | Ratownik (Stanisław Ogonek) | Rozgonił tłum i rozpoznał „ustawioną” ucieczkę z pożaru (s1), udowodnił podpalenie i zabudował pomnik (s2), wysłał Tosię i Bartka po puszkę (s3), ewakuował cywilów z term (s4) |
-| Luna | Medyczka, z psem Fafikiem | Ustabilizowała Xaviera (s1), z Fafikiem wyczuła ślad od baru do pomnika (s2), zbadała Idę i jej dłonie (s3), uratowała Mareczka (s4) |
+| Luna | Medyczka (Aniela), z psem Fafikiem | Ustabilizowała Xaviera (s1), z Fafikiem wyczuła ślad od baru do pomnika (s2), zbadała Idę i jej dłonie (s3), uratowała Mareczka (s4) |
 | Finka | Likwidator Szkód (Leon) | Przejrzał dokumenty i wynegocjował BHP (s1), prześwietlił operację Kseni i zdobył zasoby u Centrali (s2), czyścił dane dla haka Irse (s3), wymyślił podjazd autem (s4) |
 
 Fafik jest naszym jedynym czujnikiem anomalii. Przez całą przygodę prowadził nas tam, gdzie sprzęt nic nie pokazywał.
@@ -43,7 +43,7 @@ Xavier pojechał z sierżantem Obuchem do przychodni, a my się rozdzieliłyśmy
 
 Irse i Leon odwiedzili Ksenię w penthousie, który okazał się centrum operacyjnym ze skrzyniami sprzętu i dronami. Ksenia narzekała przez telefon, że temperatura w podłożu jest wyższa, niż mówiły raporty, a o miejscowych mówiła z pogardą. Irse zdobyła jej chusteczkę i włosy i zeskanowała ją: Ksenia ma wszczepy zastępujące organy i te wszczepy szwankują. Leon ustalił później, że plan odbudowy Szemrot to pięcioletnia wydmuszka, operacja Kseni wygląda na samowolkę, a temperatura w okolicy rośnie od lat, choć termy ledwo działają.
 
-Stanisław i Luna udowodnili, że bar podpalono celowo. W piwnicy przy drzwiach stała druga butla z gazem, ustawiona tak, żeby wybuch zasypał wejście, a pod piwnicą było zamurowane, częściowo skute zejście niżej. Fafik powiązał drzwi baru z pomnikiem, a z piwnicy czuł coś osobnego. Pomnik zabudowałyśmy blachą pod pozorem inspekcji i pobrałyśmy próbki z kikuta: żadnych śladów narzędzia ani opiłków.
+Stanisław i Aniela udowodnili, że bar podpalono celowo. W piwnicy przy drzwiach stała druga butla z gazem, ustawiona tak, żeby wybuch zasypał wejście, a pod piwnicą było zamurowane, częściowo skute zejście niżej. Fafik powiązał drzwi baru z pomnikiem, a z piwnicy czuł coś osobnego. Pomnik zabudowałyśmy blachą pod pozorem inspekcji i pobrałyśmy próbki z kikuta: żadnych śladów narzędzia ani opiłków.
 
 Centrala zadzwoniła z opieprzem, a skończyło się na 3 dniach na zamknięcie sprawy, kontenerze medycznym, zgodzie na badania mieszkańców, pozwoleniu na hakowanie i sprzęcie do podziemi. W tym czasie Ida nadała krótki stream spod targowiska o ścianie, „za którą są ludzie”. Młodzież uznała, że dorośli chcą ją zabić, a my postanowiłyśmy zejść pod ziemię.
 
@@ -65,7 +65,7 @@ Wróciłyśmy z Idą i dzieciakiem pod termy i wyszłyśmy prosto na ludzi Kseni
 
 W zamknięciu Fafik odsuwał dzieciaka od Idy, a nam po godzinie zrobiło się niedobrze. Przez drzwi przekonałyśmy strażników, że mamy pacjentkę w potrzebie, i jeden z nich poszedł kogoś zawiadomić.
 
-Potem na termy wszedł posąg Sowińskiego: rozrywał sufity, chodził czasem na trzech kończynach i zabijał cienkimi jak igły nićmi. Ten sam strażnik otworzył nam drzwi, rzucił pistolet i został, żeby nas osłaniać. Odmówiłyśmy wyjścia bez cywilów. Luna wróciła po ciężko rannego żołnierza, którego nazwała Mareczkiem, Stanisław i Leon zbierali ludzi, a Irse wyprowadziła Idę i dzieciaka. Kiedy posąg ruszył przez parking w ich stronę, Irse wjechała w niego pancernym SUV-em, wyskoczyła i wysadziła auto. Posąg odwrócił się i zszedł pod ziemię, a dziurę zakleiła błona z brązu.
+Potem na termy wszedł posąg Sowińskiego: rozrywał sufity, chodził czasem na trzech kończynach i zabijał cienkimi jak igły nićmi. Ten sam strażnik otworzył nam drzwi, rzucił pistolet i został, żeby nas osłaniać. Odmówiłyśmy wyjścia bez cywilów. Aniela wróciła po ciężko rannego żołnierza, którego nazwała Mareczkiem, Stanisław i Leon zbierali ludzi, a Irse wyprowadziła Idę i dzieciaka. Kiedy posąg ruszył przez parking w ich stronę, Irse wjechała w niego pancernym SUV-em, wyskoczyła i wysadziła auto. Posąg odwrócił się i zszedł pod ziemię, a dziurę zakleiła błona z brązu.
 
 Następnego dnia przebadałyśmy masę ludzi. Ida przechodzi mocną przemianę anomalną i potrzebuje operacji, ale przeżyje. Mareczek żyje, w ciężkim stanie. Zginęło dużo żołnierzy Kseni i praktycznie nikt poza nimi. Ksenia oskarżyła nas o zniszczenie jej mienia, więc na polecenie szefowej musimy coś dla niej zrobić.
 

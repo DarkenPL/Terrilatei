@@ -22,7 +22,7 @@ Oficjalnie jesteśmy ekipą towarzystwa ubezpieczeniowego; przyjeżdżamy, kiedy
 | --- | --- | --- |
 | Irse | Infiltrator (drobna, w kurtce z kapturem; ma sprzęt komputerowy) | Rozbroiła napastnika, złamała Xaviera w przesłuchaniu, przeglądała jego telefon |
 | Kate | Ratownik Stanisław Ogonek (w mundurze) | Rozgonił tłum, prowadził pytania, rozpoznał „ustawioną” ucieczkę z pożaru |
-| Luna | Medyczka, z psem wyczuwającym anomalie (roboczo: Fafik) | Stabilizacja Xaviera, przekonała Zawirucha do zamknięcia wejść do tuneli |
+| Luna | Medyczka (Aniela), z psem wyczuwającym anomalie (roboczo: Fafik) | Stabilizacja Xaviera, przekonała Zawirucha do zamknięcia wejść do tuneli |
 | Finka | Likwidator Szkód (postać męska) | Przejrzał dokumenty ubezpieczeniowe i maile Kseni Radlic, wynegocjował BHP |
 
 MG: Darken. Azality nikt nie wziął.
@@ -79,7 +79,7 @@ Przyjechałyśmy po anonimowym zgłoszeniu: ktoś twierdził, że pomnik Sowińs
 - Tłum twierdził, że Xavier podpalił bar i porwał Idę. Dowodów nie było, tylko to, że jest „inny” i uważany za Noktianina.
 - Gdy jeden z napastników przyłożył Xavierowi pistolet do głowy, Irse go rozbroiła bez krzywdy, wyjęła magazynek i oddała mu pustą broń.
 - Irse przypomniała tłumowi, że samosądy to domena Noktian, nie cywilizowanych ludzi. Łomiarz rzucił łom; prowodyrzy są zastraszeni i nie spróbują ponownie.
-- Pies Luny warczał na coś magicznego w tłumie, ale nie udało się ustalić źródła.
+- Pies Anieli warczał na coś magicznego w tłumie, ale nie udało się ustalić źródła.
 - Stanisław, jako ratownik w mundurze, rozgonił tłum autorytetem. Finka pozbierał podeptaną siatkę Xaviera: duża porcja barowych burgerów z bułą, bez firmowego opakowania.
 
 ### 2. Rozbrojenie atakujących
@@ -89,7 +89,7 @@ Pula: **Tp Z +4**, czyli Typowy, z Zasobem i 4 uznaniowymi (9 V, 4 X, 4 Vr, 3 Vz
 | # | Żeton | Co się stało |
 | --- | --- | --- |
 | 1 | Vr | Irse rozbraja mężczyznę z pistoletem, bez robienia mu krzywdy |
-| 2 | X | Pies Luny warczy, reagując na aurę magiczną w tłumie; ludzie się płoszą, źródła nie widać |
+| 2 | X | Pies Anieli warczy, reagując na aurę magiczną w tłumie; ludzie się płoszą, źródła nie widać |
 | 3 | V | Łomiarz rzuca łom; prowodyrzy zastraszeni, nie spróbują ponownie |
 | 4 | Vr | Stanisław rozgania tłum autorytetem munduru (z nagrania) |
 
@@ -116,7 +116,7 @@ Pula: **Ex +4Vr +3Vz**, czyli Ekstremalny, z 4 uznaniowymi i 3 złotymi sukcesam
 | --- | --- | --- |
 | 1 | V | Xavier wierzy w groźbę Irse i zaczyna pękać (z nagrania) |
 | — | +Vr | Bonus do puli za odgrywanie przesłuchania (z nagrania) |
-| 2 | V | Po słowach Luny i przy psie mówi, że Ida to jego dziewczyna (z nagrania) |
+| 2 | V | Po słowach Anieli i przy psie mówi, że Ida to jego dziewczyna (z nagrania) |
 | — | +Vr | Bonus za oddanie mu siatki z jedzeniem przez Finkę (z nagrania) |
 | 3 | X | Telefon Xaviera zasypany wiadomościami: młodzież organizuje poszukiwania (z nagrania) |
 | 4 | Vr | Xavier oddaje Irse odblokowany telefon (z nagrania) |
@@ -134,7 +134,7 @@ Zawiruch będzie uspokajał ludzi i porządnie zabezpieczy wejścia do tuneli, a
 To on wezwał naszą ekipę przez znajomość ze Stanisławem. Pragmatyk: Noktianin czy nie, ważne że płaci za stoisko; chce jak najszybciej końca zamieszania.
 
 - Irse przekonała go do uspokajania ludzi, choć nadal podejrzewa, że sytuacja jest znacznie gorsza, niż mówimy.
-- Luna „jak stary do starego” poprosiła, żeby młodzież nie wchodziła do tuneli. Zadziałało jak sito: głupsze dzieci nie wejdą, sprawniejsze mogą się przedostać.
+- Aniela „jak stary do starego” poprosiła, żeby młodzież nie wchodziła do tuneli. Zadziałało jak sito: głupsze dzieci nie wejdą, sprawniejsze mogą się przedostać.
 - Chciałyśmy, żeby wziął to na serio: zgodził się, ale kosztem godzin roboczych i materiałów. Firma wypłaciła mu nieznaczną, ale nie drobną kwotę. Finka zażądał wykonania zgodnie z prawem i przesłanymi przez siebie wymogami BHP.
 - Udostępnił nagrania z kamer i dokumenty.
 
@@ -146,7 +146,7 @@ Pula: **Tr +Vr**, czyli Trudny, z 1 uznaniowym (6 V, 8 X, 1 Vr). W trakcie dosz�
 | --- | --- | --- |
 | 1 | X | Zawiruch sądzi, że jest gorzej, niż mówimy |
 | 2 | V | Mimo to będzie uspokajał ludzi |
-| — | +Vr | Bonus za prośbę Luny „jak stary do starego” (z nagrania) |
+| — | +Vr | Bonus za prośbę Anieli „jak stary do starego” (z nagrania) |
 | 3 | V | Zabezpieczy wejście do tuneli |
 | 4 | X | Musimy zapłacić, ale zabezpieczy je mocno |
 | — | +Vr | Bonus za żądanie Finki, by zrobił to zgodnie z prawem i BHP (z nagrania) |
